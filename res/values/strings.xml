@@ -410,6 +410,7 @@
     <string name="profile_lockmode_policy_disabled_summary">This profile option is disabled by a device administrator policy</string>
     <string name="profile_lockmode_insecure_summary">Don\'t ask for PIN or password</string>
     <string name="profile_lockmode_disabled_summary">Disable lock screen</string>
+    <string name="profile_lockmode_disable_warning">Disabling the lock screen will allow anyone with access to this device to unlock it and view your data without entering a PIN, pattern, or password.</string>
     <string name="profile_airplanemode_title">Airplane mode</string>
 
     <string name="profile_brightness_title">Screen brightness</string>
