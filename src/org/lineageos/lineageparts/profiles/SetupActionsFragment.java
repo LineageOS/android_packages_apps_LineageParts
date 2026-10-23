@@ -16,6 +16,7 @@ import static lineageos.profiles.ConnectionSettings.PROFILE_CONNECTION_WIFIAP;
 
 import android.app.Activity;
 import android.app.Dialog;
+import android.app.KeyguardManager;
 import android.app.admin.DevicePolicyManager;
 import android.bluetooth.BluetoothManager;
 import android.content.ContentResolver;
@@ -524,6 +525,8 @@ public class SetupActionsFragment extends SettingsPreferenceFragment
         AlertDialog.Builder builder = new AlertDialog.Builder(getActivity());
         final String[] lockEntries =
                 getResources().getStringArray(R.array.profile_lockmode_entries);
+        boolean isDeviceSecure =
+                getActivity().getSystemService(KeyguardManager.class).isDeviceSecure();
 
         int defaultIndex = 0; // no action
         for (int i = 0; i < LOCKMODE_MAPPING.length; i++) {
@@ -536,14 +539,28 @@ public class SetupActionsFragment extends SettingsPreferenceFragment
         builder.setTitle(R.string.profile_lockmode_title);
         builder.setSingleChoiceItems(lockEntries, defaultIndex,
                 (DialogInterface.OnClickListener) (dialog, item) -> {
-            mProfile.setScreenLockMode(new LockSettings(LOCKMODE_MAPPING[item]));
-            updateProfile();
-            mAdapter.notifyDataSetChanged();
+            int lockMode = LOCKMODE_MAPPING[item];
             dialog.dismiss();
+            if (lockMode == Profile.LockMode.DISABLE && isDeviceSecure) {
+                new AlertDialog.Builder(getActivity())
+                        .setMessage(R.string.profile_lockmode_disable_warning)
+                        .setPositiveButton(android.R.string.ok,
+                                (d, w) -> applyLockMode(lockMode))
+                        .setNegativeButton(android.R.string.cancel, null)
+                        .show();
+                return;
+            }
+            applyLockMode(lockMode);
         });
 
         builder.setNegativeButton(android.R.string.cancel, null);
         return builder.create();
+    }
+
+    private void applyLockMode(int lockMode) {
+        mProfile.setScreenLockMode(new LockSettings(lockMode));
+        updateProfile();
+        mAdapter.notifyDataSetChanged();
     }
 
     private AlertDialog requestDozeModeDialog() {
