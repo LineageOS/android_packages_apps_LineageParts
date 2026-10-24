@@ -98,6 +98,13 @@
     <string name="accessories_battery_status_discharging">Discharging</string>
     <string name="accessories_battery_status_not_charging">Not charging</string>
 
+    <!-- Accessories - Bluetooth -->
+    <string name="accessories_bluetooth_required_title">Bluetooth required</string>
+    <string name="accessories_bluetooth_required_message">%s connects over Bluetooth. Turn on Bluetooth to use it.</string>
+    <string name="accessories_bluetooth_required_turn_on">Turn on</string>
+    <string name="accessories_bluetooth_off_title">Bluetooth is off</string>
+    <string name="accessories_bluetooth_off_message">No action has been taken. %s won\'t connect until Bluetooth is turned on.</string>
+
     <!-- Charging control settings -->
     <string name="charging_control_title">Charging control</string>
     <string name="charging_control_enable_title">Enable charging control</string>
