@@ -5,10 +5,16 @@
 
 package org.lineageos.lineageparts.accessories
 
+import android.app.Activity
+import android.bluetooth.BluetoothAdapter
+import android.bluetooth.BluetoothManager
+import android.content.Intent
 import android.os.Bundle
 import android.view.View
 import android.widget.CompoundButton
 import android.widget.Toast
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.appcompat.app.AlertDialog
 import androidx.core.os.bundleOf
 import androidx.lifecycle.lifecycleScope
 import androidx.preference.Preference
@@ -21,6 +27,7 @@ import lineageos.accessories.AccessoryInfo
 import lineageos.accessories.AccessoryStatus
 import lineageos.accessories.AccessoryType
 import lineageos.accessories.BatteryInfo
+import lineageos.accessories.DataLinkType
 import lineageos.accessories.IAccessoriesCallback
 import lineageos.accessories.IAccessory
 import lineageos.accessories.IAccessoryCallback
@@ -170,8 +177,54 @@ class AccessorySettings : SettingsPreferenceFragment() {
                 ).show()
 
                 enabledMainSwitchPreference.isEnabled = true
+                return@OnCheckedChangeListener
+            }
+
+            if (isChecked && usesBluetooth()) {
+                requestBluetoothEnable()
             }
         }
+
+    // A pen only reports its address once attached, so don't rely on the data link alone
+    private fun usesBluetooth() = accessoryInfo.dataLink?.type == DataLinkType.BLUETOOTH ||
+            accessoryInfo.type == AccessoryType.ACTIVE_PEN
+
+    private val enableBluetoothLauncher =
+        registerForActivityResult(ActivityResultContracts.StartActivityForResult()) { result ->
+            if (result.resultCode != Activity.RESULT_OK) {
+                AlertDialog.Builder(requireContext())
+                    .setTitle(R.string.accessories_bluetooth_off_title)
+                    .setMessage(
+                        getString(
+                            R.string.accessories_bluetooth_off_message,
+                            accessoryInfo.displayName,
+                        )
+                    )
+                    .setPositiveButton(android.R.string.ok, null)
+                    .show()
+            }
+        }
+
+    private fun requestBluetoothEnable() {
+        val adapter = requireContext().getSystemService(BluetoothManager::class.java)?.adapter
+        if (adapter == null || adapter.isEnabled) {
+            return
+        }
+
+        AlertDialog.Builder(requireContext())
+            .setTitle(R.string.accessories_bluetooth_required_title)
+            .setMessage(
+                getString(
+                    R.string.accessories_bluetooth_required_message,
+                    accessoryInfo.displayName,
+                )
+            )
+            .setPositiveButton(R.string.accessories_bluetooth_required_turn_on) { _, _ ->
+                enableBluetoothLauncher.launch(Intent(BluetoothAdapter.ACTION_REQUEST_ENABLE))
+            }
+            .setNegativeButton(android.R.string.cancel, null)
+            .show()
+    }
 
     override fun onCreatePreferences(savedInstanceState: Bundle?, rootKey: String?) {
         super.onCreatePreferences(savedInstanceState, rootKey)
