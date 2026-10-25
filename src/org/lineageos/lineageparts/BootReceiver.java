@@ -15,6 +15,7 @@ import android.util.Log;
 
 import androidx.preference.PreferenceManager;
 
+import org.lineageos.lineageparts.accessories.AccessoryTileService;
 import org.lineageos.lineageparts.contributors.ContributorsCloudFragment;
 import org.lineageos.lineageparts.gestures.TouchscreenGestureSettings;
 import org.lineageos.lineageparts.input.ButtonSettings;
@@ -31,6 +32,7 @@ public class BootReceiver extends BroadcastReceiver {
         ContributorsCloudFragment.extractContributorsCloudDatabase(ctx);
 
         // Toggle visibility of some settings regardless of user type
+        AccessoryTileService.updateTilesAvailability(ctx);
         LiveDisplaySettings.restoreLiveDisplay(ctx);
         TouchscreenGestureSettings.restoreTouchscreenGestures(ctx);
 
