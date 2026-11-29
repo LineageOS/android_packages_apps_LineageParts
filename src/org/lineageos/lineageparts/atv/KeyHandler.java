@@ -25,6 +25,7 @@ public class KeyHandler implements DeviceKeyHandler {
     private static Map<Integer, String> KEYMAP;
 
     private final Context mContext;
+    private final RemotePairingPrompt mRemotePairingPrompt;
 
     public KeyHandler(Context context) {
         mContext = context;
@@ -36,6 +37,8 @@ public class KeyHandler implements DeviceKeyHandler {
 
         KEYMAP = IntStream.range(0, keycodes.length).boxed()
                 .collect(Collectors.toMap(i -> keycodes[i], i -> packages[i]));
+
+        mRemotePairingPrompt = new RemotePairingPrompt(mContext);
     }
 
     public KeyEvent handleKeyEvent(KeyEvent event) {
