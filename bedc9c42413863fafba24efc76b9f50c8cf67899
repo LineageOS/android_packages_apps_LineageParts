@@ -18,6 +18,24 @@
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     },
     {
+      "unresolved": false,
+      "key": {
+        "uuid": "884c26df_636d52ed",
+        "filename": "src/org/lineageos/lineageparts/accessories/AccessorySettings.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 70,
+      "author": {
+        "id": 26349
+      },
+      "writtenOn": "2026-11-29T06:13:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "f13fbc58_d2a0098f",
+      "revId": "bedc9c42413863fafba24efc76b9f50c8cf67899",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
       "unresolved": true,
       "key": {
         "uuid": "a5499a24_15194a91",
@@ -31,6 +49,24 @@
       "writtenOn": "2026-11-27T17:57:03Z",
       "side": 1,
       "message": "I\u0027d use a plain switch, no need to be fancy...",
+      "revId": "bedc9c42413863fafba24efc76b9f50c8cf67899",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "f7effe6d_10e8265e",
+        "filename": "src/org/lineageos/lineageparts/accessories/BatteryUtils.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 83,
+      "author": {
+        "id": 26349
+      },
+      "writtenOn": "2026-11-29T06:13:49Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "a5499a24_15194a91",
       "revId": "bedc9c42413863fafba24efc76b9f50c8cf67899",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
