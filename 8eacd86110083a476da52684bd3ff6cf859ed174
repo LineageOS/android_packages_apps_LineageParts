@@ -22,6 +22,30 @@
       },
       "revId": "8eacd86110083a476da52684bd3ff6cf859ed174",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "e20be770_22674484",
+        "filename": "src/org/lineageos/lineageparts/accessories/AccessoryTileService.kt",
+        "patchSetId": 2
+      },
+      "lineNbr": 218,
+      "author": {
+        "id": 26349
+      },
+      "writtenOn": "2026-11-29T06:14:39Z",
+      "side": 1,
+      "message": "Done",
+      "parentUuid": "505608be_2ac3088a",
+      "range": {
+        "startLine": 216,
+        "startChar": 0,
+        "endLine": 218,
+        "endChar": 72
+      },
+      "revId": "8eacd86110083a476da52684bd3ff6cf859ed174",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
