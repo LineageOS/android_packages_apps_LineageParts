@@ -16,6 +16,24 @@
       "message": "I don\u0027t think this would detect everything to prevent this from triggering. For instance, I run atv on gaming handhelds such as the AYN Odin 3, which has a built-in controller over uart. Not sure I like the idea in general either, I can see it kicking in when not intended. Most devices either have a built-in button set to keycode pairing like the aml devices or have usb A ports like the SHIELD devices. Either can recover a device that has unpaired all devices or had the remote lost, etc.",
       "revId": "11cad92df19328bbb7b37251ed755b3fce84d1bf",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "50784547_3cb9e998",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 38503
+      },
+      "writtenOn": "2026-11-29T04:33:12Z",
+      "side": 1,
+      "message": "Thank you, I was not aware of that. I also agree that forcing the pairing screen isn\u0027t ideal and could trigger unexpectedly.\n\nI only implemented it as a workaround for jaws, which has no hardware keys or pairing button, and whose only USB port becomes unavailable for peripherals when USB debugging is enabled. I\u0027ll try to find a way to recover controls specific to jaws instead.",
+      "parentUuid": "2bda43f8_e86b9354",
+      "revId": "11cad92df19328bbb7b37251ed755b3fce84d1bf",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
