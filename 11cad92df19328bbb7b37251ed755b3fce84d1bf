@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "2bda43f8_e86b9354",
+        "filename": "/PATCHSET_LEVEL",
+        "patchSetId": 1
+      },
+      "lineNbr": 0,
+      "author": {
+        "id": 14048
+      },
+      "writtenOn": "2026-11-29T04:16:04Z",
+      "side": 1,
+      "message": "I don\u0027t think this would detect everything to prevent this from triggering. For instance, I run atv on gaming handhelds such as the AYN Odin 3, which has a built-in controller over uart. Not sure I like the idea in general either, I can see it kicking in when not intended. Most devices either have a built-in button set to keycode pairing like the aml devices or have usb A ports like the SHIELD devices. Either can recover a device that has unpaired all devices or had the remote lost, etc.",
+      "revId": "11cad92df19328bbb7b37251ed755b3fce84d1bf",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
