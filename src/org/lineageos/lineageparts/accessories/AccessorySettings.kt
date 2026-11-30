@@ -20,7 +20,6 @@ import androidx.lifecycle.lifecycleScope
 import androidx.preference.Preference
 import com.android.settingslib.widget.FooterPreference
 import com.android.settingslib.widget.MainSwitchPreference
-import kotlin.properties.Delegates
 import kotlinx.coroutines.launch
 import lineageos.accessories.AccessoriesInterface
 import lineageos.accessories.AccessoryInfo
@@ -74,6 +73,8 @@ class AccessorySettings : SettingsPreferenceFragment() {
 
                 view?.also { v ->
                     viewLifecycleOwner.lifecycleScope.launch {
+                        updateEnabledMainSwitchPreference()
+
                         namePreference.summary = it.displayName
 
                         typePreference.setSummary(
@@ -100,10 +101,7 @@ class AccessorySettings : SettingsPreferenceFragment() {
 
             view?.also { v ->
                 viewLifecycleOwner.lifecycleScope.launch {
-                    enabledMainSwitchPreference.isEnabled = status in listOf(
-                        AccessoryStatus.DISABLED,
-                        AccessoryStatus.ENABLED,
-                    )
+                    updateEnabledMainSwitchPreference()
 
                     enabledMainSwitchPreference.removeOnSwitchChangeListener(
                         enabledOnCheckedChangeListener
@@ -151,7 +149,7 @@ class AccessorySettings : SettingsPreferenceFragment() {
     private lateinit var accessory: IAccessory
 
     private lateinit var accessoryInfo: AccessoryInfo
-    private var accessoryStatus by Delegates.notNull<Byte>()
+    private var accessoryStatus: Byte? = null
     private var batteryInfo: BatteryInfo? = null
 
     private val enabledOnCheckedChangeListener =
@@ -176,6 +174,15 @@ class AccessorySettings : SettingsPreferenceFragment() {
                 requestBluetoothEnable()
             }
         }
+
+    // Only allow toggling once both the info and the status are known
+    private fun updateEnabledMainSwitchPreference() {
+        enabledMainSwitchPreference.isEnabled = ::accessoryInfo.isInitialized &&
+                accessoryInfo.supportsToggling && accessoryStatus in listOf(
+                    AccessoryStatus.DISABLED,
+                    AccessoryStatus.ENABLED,
+                )
+    }
 
     // A pen only reports its address once attached, so don't rely on the data link alone
     private fun usesBluetooth() = accessoryInfo.dataLink?.type == DataLinkType.BLUETOOTH ||
