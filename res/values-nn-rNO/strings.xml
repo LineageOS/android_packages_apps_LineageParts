@@ -164,6 +164,7 @@
     <string name="hardware_keys_action_last_app">Førre app</string>
     <string name="hardware_keys_action_split_screen">Delt skjerm</string>
     <string name="hardware_keys_action_kill_app">Tvangsavslutt app</string>
+    <string name="hardware_keys_action_cycle_ringer_mode">Veksla ringjemodus</string>
     <string name="camera_sleep_on_release_title">Skjermkikk</string>
     <string name="camera_sleep_on_release_summary">Om du trykkjer knappen halvvegs ned, vil skjermen berre vera på så lenge du held han inne</string>
     <string name="camera_launch_title">Start kameraet</string>
