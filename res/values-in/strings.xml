@@ -52,8 +52,12 @@
     <string name="charging_control_enable_title">Aktifkan kontrol pengisian daya</string>
     <string name="charging_control_mode_title">Mode pengisian daya</string>
     <string name="charging_control_mode_auto_title">Jadwal otomatis</string>
+    <string name="charging_control_mode_auto_summary">Secara otomatis menentukan kapan mulai mengisi daya berdasarkan alarm yang ditetapkan</string>
     <string name="charging_control_mode_custom_summary">Tetapkan target waktu untuk mengisi penuh</string>
+    <string name="charging_control_mode_limit_title">Pengisian daya terbatas</string>
+    <string name="charging_control_mode_limit_summary">Batasi pengisian daya hingga persentase tertentu</string>
     <string name="charging_control_start_time_title">Waktu mulai</string>
+    <string name="charging_control_start_time_summary">Kontrol pengisian daya aktif saat Anda mulai mengisi daya setelah %s</string>
     <string name="charging_control_target_time_title">Targetkan waktu hingga terisi penuh</string>
     <string name="charging_control_target_time_summary">Baterai akan terisi penuh pada %s</string>
     <string name="charging_control_limit_title">Batas</string>
@@ -82,6 +86,7 @@
     <string name="notification_light_automagic_summary">Memilih warna otomatis</string>
     <string name="led_notification_title">Pengaturan lampu</string>
     <string name="led_notification_text">Lampu LED diaktifkan oleh pengaturan</string>
+    <string name="notification_light_add_apps_empty_summary">Untuk menambahkan per kontrol aplikasi, aktifkan \'%1$s\' dan tekan \'Tambah\'</string>
     <string name="live_display_summary">Optimalkan layar berdasarkan waktu dan kondisi ruangan untuk meningkatkan keterbacaan dan mengurangi kelelahan mata</string>
     <string name="live_display_mode">Mode tampilan</string>
     <string name="live_display_color_temperature_title">Suhu pada warna</string>
@@ -196,11 +201,13 @@
     <string name="swap_capacitive_keys_title">Tukar tombol kapasitif</string>
     <string name="swap_capacitive_keys_summary">Tukar urutan tombol ringkasan aplikasi dan tombol kembali</string>
     <string name="navigation_bar_category">Bar Navigasi</string>
+    <string name="navigation_bar_enable_taskbar_title">Aktifkan taskbar</string>
     <string name="navigation_bar_left_summary">Tempatkan navigasi bar di sebelah kiri layar dalam mode lanskap</string>
     <string name="navigation_bar_back_long_press_title">Tindakan tekan lama tombol kembali</string>
     <string name="navigation_bar_home_long_press_title">Tindakan menekan lama home</string>
     <string name="navigation_bar_home_double_tap_title">Tindakan dua kali ketuk home</string>
     <string name="navigation_bar_app_switch_long_press_title">Tindakan menekan lama recent</string>
+    <string name="navigation_bar_edge_long_swipe_title">Tindakan geser lama dari tepi</string>
     <string name="power_menu_title">Menu power</string>
     <string name="power_menu_items_title">Item menu daya</string>
     <string name="power_menu_screenshot_title">Tangkap layar</string>
