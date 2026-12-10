@@ -5,10 +5,6 @@
 -->
 <PreferenceScreen xmlns:android="http://schemas.android.com/apk/res/android">
 
-    <org.lineageos.lineageparts.widget.WallOfTextPreference
-        android:icon="@drawable/ic_trust"
-        android:summary="@string/trust_onboarding_description" />
-
     <PreferenceCategory android:title="@string/trust_category_features">
 
         <Preference
