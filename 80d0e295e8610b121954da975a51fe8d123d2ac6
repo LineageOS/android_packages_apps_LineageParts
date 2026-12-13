@@ -1,0 +1,27 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "9e8c969e_ab256754",
+        "filename": "res/values/strings.xml",
+        "patchSetId": 2
+      },
+      "lineNbr": 458,
+      "author": {
+        "id": 16185
+      },
+      "writtenOn": "2026-12-13T17:55:04Z",
+      "side": 1,
+      "message": "```suggestion\n    \u003cstring name\u003d\"profile_lockmode_disable_warning\"\u003eDisabling the lock screen will allow anyone with access to this device to unlock it and view your data without entering a PIN, pattern, or password.\u003c/string\u003e\n```",
+      "range": {
+        "startLine": 458,
+        "startChar": 52,
+        "endLine": 458,
+        "endChar": 207
+      },
+      "revId": "80d0e295e8610b121954da975a51fe8d123d2ac6",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
