@@ -109,10 +109,6 @@ public class BatteryLightSettings extends SettingsPreferenceFragment implements
 
         int batteryBrightness = mBatteryBrightnessPref.getBrightnessSetting();
 
-        mLightEnabledPref.setDefaultValue(DEFAULT_LIGHT_ENABLED_PREF);
-        mLightFullChargeDisabledPref.setDefaultValue(DEFAULT_LIGHT_FULL_CHARGE_DISABLED_PREF);
-        mPulseEnabledPref.setDefaultValue(DEFAULT_PULSE_ENABLED_PREF);
-
         if (!blinkingLed || segmentedBatteryLed) {
             generalPrefs.removePreference(mPulseEnabledPref);
         }

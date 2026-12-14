@@ -11,7 +11,8 @@
 
     <lineageos.preference.LineageSystemSettingMainSwitchPreference
         android:key="battery_light_enabled"
-        android:title="@string/battery_light_enable_title" />
+        android:title="@string/battery_light_enable_title"
+        android:defaultValue="true" />
 
     <PreferenceCategory
         android:key="general_section"
@@ -20,11 +21,13 @@
         <lineageos.preference.LineageSystemSettingSwitchPreference
             android:key="battery_light_pulse"
             android:title="@string/battery_low_pulse_title"
+            android:defaultValue="true"
             android:dependency="battery_light_enabled" />
 
         <lineageos.preference.LineageSystemSettingSwitchPreference
             android:key="battery_light_full_charge_disabled"
             android:title="@string/battery_light_full_charge_disabled_title"
+            android:defaultValue="true"
             android:dependency="battery_light_enabled" />
 
     </PreferenceCategory>
