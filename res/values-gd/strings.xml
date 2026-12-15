@@ -48,6 +48,13 @@
     <string name="light_brightness_title">Ìrean na soilleireachd</string>
     <string name="light_brightness_normal">Àbhaisteach</string>
     <string name="light_brightness_zen">Na bris a-steach orm</string>
+    <string name="accessories_accessory_enabled_title">An comas</string>
+    <string name="accessories_accessory_name_title">Ainm</string>
+    <string name="accessories_accessory_status_title">Staid</string>
+    <string name="accessories_accessory_status_disabled">À comas</string>
+    <string name="accessories_accessory_status_enabled">An comas</string>
+    <string name="accessories_battery_status_charging">’Ga theàirrdseadh</string>
+    <string name="accessories_bluetooth_required_turn_on">Cuir air</string>
     <string name="battery_light_title">Solas a’ bhataraidh</string>
     <string name="battery_light_enable_title">Cuir an comas solas a’ bhataraidh</string>
     <string name="battery_low_pulse_title">Dèan frith-bhualadh nuair a bhios am bataraidh fann</string>
@@ -492,10 +499,6 @@
     <string name="trust_warnings_alerts_intro">Tagh na cùisean tèarainteachd a bu toigh leat rabhaidhean fhaighinn mu an dèidhinn. Mholamaid gun cuir thu na rabhaidhean uile an comas a chùm do shàbhailteachd</string>
     <string name="trust_warnings_selinux">Staid SELinux</string>
     <string name="trust_warnings_keys">Soidhneadh na togail</string>
-    <string name="trust_onboarding_title">Faigh earbsa</string>
-    <string name="trust_onboarding_description">Cuidichidh an earbsa dhut ach an cùm thu an t-uidheam agad tèarainte is ach an dìon thu do phrìobhaideachd.\nCha nochd ìomhaigheag na h-earbsa mura deach susbaint na duilleige a dhearbhadh.</string>
-    <string name="trust_onboarding_learn_more">Barrachd fiosrachaidh</string>
-    <string name="trust_onboarding_done">Tha mi agaibh</string>
     <string name="trust_restrict_usb_title">Cuingich USB</string>
     <string name="sms_security_check_limit_title">Crìoch nan teachdaireachdan SMS</string>
     <string name="sms_security_check_limit_summary">Faodaidh aplacaidean %s teachdaireachd(an) a chur am broinn mionaid mus dèid dearbhadh iarraidh orra</string>

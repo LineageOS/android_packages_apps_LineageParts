@@ -43,6 +43,12 @@
     <string name="pulse_speed_normal">Нормално</string>
     <string name="pulse_speed_slow">Бавно</string>
     <string name="pulse_speed_very_slow">Многу бавно</string>
+    <string name="accessories_accessory_enabled_title">Овозможено</string>
+    <string name="accessories_accessory_name_title">Име</string>
+    <string name="accessories_accessory_status_disabled">Оневозможено</string>
+    <string name="accessories_accessory_status_enabled">Овозможено</string>
+    <string name="accessories_battery_status_charging">Полнење</string>
+    <string name="accessories_bluetooth_required_turn_on">Уклучи</string>
     <string name="battery_light_title">Светло на батеријата</string>
     <string name="battery_low_pulse_title">Пулсирај ако батеријата е празна</string>
     <string name="battery_light_list_title">Бои</string>

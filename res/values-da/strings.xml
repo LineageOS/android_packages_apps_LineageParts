@@ -48,6 +48,13 @@
     <string name="light_brightness_title">Lysstyrke</string>
     <string name="light_brightness_normal">Normal</string>
     <string name="light_brightness_zen">Forstyr ikke</string>
+    <string name="accessories_accessory_enabled_title">Aktiveret</string>
+    <string name="accessories_accessory_name_title">Navn</string>
+    <string name="accessories_accessory_status_title">Status</string>
+    <string name="accessories_accessory_status_disabled">Deaktiveret</string>
+    <string name="accessories_accessory_status_enabled">Aktiveret</string>
+    <string name="accessories_battery_status_charging">Oplader</string>
+    <string name="accessories_bluetooth_required_turn_on">Tænd</string>
     <string name="charging_control_title">Opladningskontrol</string>
     <string name="charging_control_enable_title">Aktivér opladningskontrol</string>
     <string name="charging_control_mode_title">Opladnings tilstand</string>
@@ -493,9 +500,6 @@
     <string name="trust_category_tools">Privatliv</string>
     <string name="trust_notification_alerts_title">Sikkerhedsadvarsler</string>
     <string name="trust_warnings_selinux">SELinux status</string>
-    <string name="trust_onboarding_title">Sig hej til Tillid</string>
-    <string name="trust_onboarding_learn_more">Lær mere</string>
-    <string name="trust_onboarding_done">Forstået</string>
     <string name="trust_restrict_usb_summary">Styr understøttelse af USB-forbindelser som høretelefoner, lagerenheder, input (mus, tastaturer, joysticks) og ADB</string>
     <string name="trust_restrict_usb_always">Afvis USB-forbindelser</string>
     <string name="trust_restrict_usb_keyguard">Tillad USB-forbindelser når oplåst</string>

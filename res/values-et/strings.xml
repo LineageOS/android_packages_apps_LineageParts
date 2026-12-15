@@ -47,6 +47,13 @@
     <string name="light_brightness_title">Heleduse tasemed</string>
     <string name="light_brightness_normal">Tavaline</string>
     <string name="light_brightness_zen">Mitte segada</string>
+    <string name="accessories_accessory_enabled_title">Lubatud</string>
+    <string name="accessories_accessory_name_title">Nimi</string>
+    <string name="accessories_accessory_status_title">Olek</string>
+    <string name="accessories_accessory_status_disabled">Keelatud</string>
+    <string name="accessories_accessory_status_enabled">Lubatud</string>
+    <string name="accessories_battery_status_charging">Laadimine</string>
+    <string name="accessories_bluetooth_required_turn_on">Lülita sisse</string>
     <string name="battery_light_title">Aku märgutuli</string>
     <string name="battery_low_pulse_title">Vilguta aku tühjenemisel</string>
     <string name="battery_light_full_charge_disabled_title">Lülita välja, kui täielikult laetud</string>
@@ -483,10 +490,6 @@ andmete eelvaade.</string>
     <string name="trust_warnings_alerts_intro">Sa saad valida, millistest turvaohtudest soovid olla teavitatud. Sinu turvalisuse jaoks on soovitatud kõik teavitused lubada</string>
     <string name="trust_warnings_selinux">SELinuxi olek</string>
     <string name="trust_warnings_keys">Järgu allkiri</string>
-    <string name="trust_onboarding_title">Ütle tere Trustile</string>
-    <string name="trust_onboarding_description">Trust aitab sul hoida oma seadet turvalisena ning kaitsta oma privaatsust.\nTrust-ikooni kuvatakse vaid siis, kui lehe sisu on kinnitatud.</string>
-    <string name="trust_onboarding_learn_more">Lisateave</string>
-    <string name="trust_onboarding_done">Sain aru</string>
     <string name="trust_restrict_usb_title">Piira USB-d</string>
     <string name="sms_security_check_limit_title">SMS-sõnumite limiit</string>
     <string name="sms_security_check_limit_summary">Rakendused saavad 1 minuti jooksul saata %s sõnumit, enne kui vajavad kinnitust</string>

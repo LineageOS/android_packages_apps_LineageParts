@@ -49,6 +49,13 @@
     <string name="light_brightness_title">ئاستی ڕووناکی</string>
     <string name="light_brightness_normal">ئاسایی</string>
     <string name="light_brightness_zen">بێزارم مەکە</string>
+    <string name="accessories_accessory_enabled_title">چالاککراو</string>
+    <string name="accessories_accessory_name_title">ناو</string>
+    <string name="accessories_accessory_status_title">دۆخ</string>
+    <string name="accessories_accessory_status_disabled">ناچالاککراو</string>
+    <string name="accessories_accessory_status_enabled">چالاککراو</string>
+    <string name="accessories_battery_status_charging">بارگاوی دەبێتەوە</string>
+    <string name="accessories_bluetooth_required_turn_on">چالاککردن</string>
     <string name="charging_control_title">کۆنتڕۆڵی بارگاویکردنەوە</string>
     <string name="charging_control_enable_title">چالاککردنی کۆنتڕۆڵی بارگاویکردنەوە</string>
     <string name="charging_control_mode_title">دۆخی بارگاویکردنەوە</string>
@@ -531,10 +538,6 @@
     <string name="trust_warnings_alerts_intro">دەتوانیت ئەو کێشە ئەمنییانە هەڵبژێریت کە دەتەوێت ئاگادارییان بیت. بۆ سەلامەتیت، پێشنیار دەکرێت هەموو ئاگادارکردنەوەکان چالاک بکەیت</string>
     <string name="trust_warnings_selinux">دۆخی SELinux</string>
     <string name="trust_warnings_keys">ئیمزای وەشان (Build signature)</string>
-    <string name="trust_onboarding_title">بەخێربێیت بۆ Trust</string>
-    <string name="trust_onboarding_description">سیستمی Trust یارمەتیدەرت دەبێت لە هێشتنەوەی ئامێرەکەت بە پارێزراوی و پاراستنی تایبەتمەندییەکانت.\nوێنۆچکەی Trust تەنها کاتێک دەردەکەوێت کە ناوەڕۆکی پەڕەکە پشتڕاست کرابێتەوە.</string>
-    <string name="trust_onboarding_learn_more">زیاتر بزانە</string>
-    <string name="trust_onboarding_done">تێگەیشتم</string>
     <string name="trust_restrict_usb_title">سنووردارکردنی USB</string>
     <string name="trust_restrict_usb_summary">کۆنتڕۆڵکردنی پاڵپشتی بۆ پەیوەندییەکانی USB وەک بیستۆک، ئامێرەکانی هەڵگرتنی داتا، ماوس و تەختەکلیل و ADB</string>
     <string name="trust_restrict_usb_always">هەمیشە USB ڕەت بکەرەوە</string>

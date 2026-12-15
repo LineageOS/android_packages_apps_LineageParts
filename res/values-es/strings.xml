@@ -49,6 +49,13 @@
     <string name="light_brightness_title">Niveles de brillo</string>
     <string name="light_brightness_normal">Normal</string>
     <string name="light_brightness_zen">No molestar</string>
+    <string name="accessories_accessory_enabled_title">Habilitado</string>
+    <string name="accessories_accessory_name_title">Nombre</string>
+    <string name="accessories_accessory_status_title">Estado</string>
+    <string name="accessories_accessory_status_disabled">Deshabilitada</string>
+    <string name="accessories_accessory_status_enabled">Habilitado</string>
+    <string name="accessories_battery_status_charging">Cargando</string>
+    <string name="accessories_bluetooth_required_turn_on">Encender</string>
     <string name="charging_control_title">Control de la carga</string>
     <string name="charging_control_enable_title">Activar el control de la carga</string>
     <string name="charging_control_mode_title">Modo de carga</string>
@@ -528,10 +535,6 @@
     <string name="trust_warnings_alerts_intro">Puedes seleccionar los problemas de seguridad de los que deseas ser avisado. Para tu seguridad, se recomienda habilitar todas las alertas</string>
     <string name="trust_warnings_selinux">Estado de SELinux</string>
     <string name="trust_warnings_keys">Firma de compilación</string>
-    <string name="trust_onboarding_title">Di hola a Trust</string>
-    <string name="trust_onboarding_description">Trust te ayuda a mantener tu dispositivo seguro y a proteger tu privacidad.\nEl icono de Trust solo se mostrará cuando el contenido de la página haya sido verificado.</string>
-    <string name="trust_onboarding_learn_more">Saber más</string>
-    <string name="trust_onboarding_done">Entiendo</string>
     <string name="trust_restrict_usb_title">Restringir USB</string>
     <string name="trust_restrict_usb_summary">Soporte de control para conexiones USB como auriculares, dispositivos de almacenamiento, entrada (ratones, teclados, joysticks) y ADB.</string>
     <string name="trust_restrict_usb_always">Denegar conexiones USB</string>

@@ -49,6 +49,13 @@
     <string name="light_brightness_title">Niveau de luminosité</string>
     <string name="light_brightness_normal">Normal</string>
     <string name="light_brightness_zen">Ne pas déranger</string>
+    <string name="accessories_accessory_enabled_title">Activé</string>
+    <string name="accessories_accessory_name_title">Nom</string>
+    <string name="accessories_accessory_status_title">État</string>
+    <string name="accessories_accessory_status_disabled">Désactivé</string>
+    <string name="accessories_accessory_status_enabled">Activé</string>
+    <string name="accessories_battery_status_charging">En charge</string>
+    <string name="accessories_bluetooth_required_turn_on">Activer</string>
     <string name="charging_control_title">Contrôle de la charge</string>
     <string name="charging_control_enable_title">Activer le contrôle de la charge</string>
     <string name="charging_control_mode_title">Mode de Charge</string>
@@ -527,10 +534,6 @@
     <string name="trust_warnings_alerts_intro">Vous pouvez sélectionner les problèmes de sécurité pour lesquels vous souhaitez être averti. Pour votre sécurité, il est recommandé d’activer toutes les alertes.</string>
     <string name="trust_warnings_selinux">État SELinux</string>
     <string name="trust_warnings_keys">Signature de la version</string>
-    <string name="trust_onboarding_title">Découvrez Trust</string>
-    <string name="trust_onboarding_description">Trust permet d\'assurer la sécurité de votre appareil et de protéger votre vie privée.\nL\'icône Trust ne s\'affiche que lorsque le contenu de la page a été vérifié.</string>
-    <string name="trust_onboarding_learn_more">En savoir plus</string>
-    <string name="trust_onboarding_done">OK</string>
     <string name="trust_restrict_usb_title">Restreindre l’USB</string>
     <string name="trust_restrict_usb_summary">Contrôler la prise en charge des connexions USB telles que les écouteurs, les périphériques de stockage, les périphériques d\'entrée (souris, claviers, joysticks) et ADB</string>
     <string name="trust_restrict_usb_always">Refuser les connexions USB</string>
