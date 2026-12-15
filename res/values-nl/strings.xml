@@ -48,6 +48,13 @@
     <string name="light_brightness_title">Helderheidsniveau</string>
     <string name="light_brightness_normal">Normaal</string>
     <string name="light_brightness_zen">Niet storen</string>
+    <string name="accessories_accessory_enabled_title">Ingeschakeld</string>
+    <string name="accessories_accessory_name_title">Naam</string>
+    <string name="accessories_accessory_status_title">Status</string>
+    <string name="accessories_accessory_status_disabled">Uitgeschakeld</string>
+    <string name="accessories_accessory_status_enabled">Ingeschakeld</string>
+    <string name="accessories_battery_status_charging">Bezig met opladen</string>
+    <string name="accessories_bluetooth_required_turn_on">Inschakelen</string>
     <string name="charging_control_title">Oplaadcontrole</string>
     <string name="charging_control_enable_title">Schakel oplaadcontrole in</string>
     <string name="charging_control_mode_title">Oplaadmodus</string>
@@ -516,10 +523,6 @@
     <string name="trust_warnings_alerts_intro">U kunt kiezen voor welke beveiligingsproblemen u gewaarschuwd wilt worden. Uit veiligheidsoverwegingen is het raadzaam om alle waarschuwingen in te schakelen</string>
     <string name="trust_warnings_selinux">SELinux-status</string>
     <string name="trust_warnings_keys">Build handtekening</string>
-    <string name="trust_onboarding_title">Zeg hallo tegen Trust</string>
-    <string name="trust_onboarding_description">Trust helpt u uw apparaat veilig te houden en uw privacy te beschermen.\nHet pictogram Trust wordt alleen weergegeven als de inhoud van de pagina is geverifieerd.</string>
-    <string name="trust_onboarding_learn_more">Meer informatie</string>
-    <string name="trust_onboarding_done">Begrepen</string>
     <string name="trust_restrict_usb_title">USB beperken</string>
     <string name="trust_restrict_usb_summary">Beheer ondersteuning voor USB-verbindingen zoals oortelefoon, opslagapparaten, invoer (microfoon, toetsenborden, joysticks) en ADB</string>
     <string name="trust_restrict_usb_always">USB-verbindingen weigeren</string>

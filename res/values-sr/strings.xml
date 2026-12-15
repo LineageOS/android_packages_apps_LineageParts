@@ -47,6 +47,13 @@
     <string name="light_brightness_title">Ниво осветљености</string>
     <string name="light_brightness_normal">Нормалан</string>
     <string name="light_brightness_zen">Не узнемиравај</string>
+    <string name="accessories_accessory_enabled_title">Омогућено</string>
+    <string name="accessories_accessory_name_title">Име</string>
+    <string name="accessories_accessory_status_title">Стање</string>
+    <string name="accessories_accessory_status_disabled">Онемогућено</string>
+    <string name="accessories_accessory_status_enabled">Омогућено</string>
+    <string name="accessories_battery_status_charging">Пуњење</string>
+    <string name="accessories_bluetooth_required_turn_on">Укључи</string>
     <string name="battery_light_title">Индикатор батерије</string>
     <string name="battery_low_pulse_title">Трепери ако је батерија на измаку</string>
     <string name="battery_light_list_title">Боје</string>
@@ -451,10 +458,6 @@
     <string name="trust_warnings_alerts_intro">Можете да изаберете на које безбедносне проблеме желите да будете упозорени. Због Ваше сигурности, препоручује се да омогућите сва обавештења</string>
     <string name="trust_warnings_selinux">SELinux статус</string>
     <string name="trust_warnings_keys">Потпис издања</string>
-    <string name="trust_onboarding_title">Кажите здраво Trust-у</string>
-    <string name="trust_onboarding_description">Trust помаже да ваш уређај и подаци буду заштићени.\n Trust икона ће бити приказана само у случају када је приказани садржај странице сигуран.</string>
-    <string name="trust_onboarding_learn_more">Сазнајте више</string>
-    <string name="trust_onboarding_done">Схватио</string>
     <string name="sms_security_check_limit_title">Ограничење SMS порука</string>
     <string name="sms_security_check_limit_summary">Апликације могу послати %s порука у минути пре него што захтевају одобрење</string>
     <string name="sms_security_check_limit_summary_none">Апликацијама није дозвољено да шаљу поруке без одобрења</string>

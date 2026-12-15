@@ -49,6 +49,13 @@
     <string name="light_brightness_title">Επίπεδα φωτεινότητας</string>
     <string name="light_brightness_normal">Κανονική</string>
     <string name="light_brightness_zen">Μην ενοχλείτε</string>
+    <string name="accessories_accessory_enabled_title">Ενεργοποιημένο</string>
+    <string name="accessories_accessory_name_title">Όνομα</string>
+    <string name="accessories_accessory_status_title">Κατάσταση</string>
+    <string name="accessories_accessory_status_disabled">Απενεργοποιημένο</string>
+    <string name="accessories_accessory_status_enabled">Ενεργοποιημένο</string>
+    <string name="accessories_battery_status_charging">Φόρτιση</string>
+    <string name="accessories_bluetooth_required_turn_on">Ενεργοποίηση</string>
     <string name="charging_control_title">Έλεγχος φόρτισης</string>
     <string name="charging_control_enable_title">Ενεργοποίηση ελέγχου φόρτισης</string>
     <string name="charging_control_mode_title">Λειτουργία φόρτισης</string>
@@ -530,10 +537,6 @@
     <string name="trust_warnings_alerts_intro">Μπορείτε να επιλέξετε τα ζητήματα ασφαλείας που θέλετε να προειδοποιείστε. Για δική σας ασφάλεια, συνιστάται να ενεργοποιήσετε όλες τις ειδοποιήσεις</string>
     <string name="trust_warnings_selinux">Κατάσταση SELinux</string>
     <string name="trust_warnings_keys">Υπογραφή build</string>
-    <string name="trust_onboarding_title">Υποδεχθείτε την Εμπιστοσύνη</string>
-    <string name="trust_onboarding_description">Η Εμπιστοσύνη σάς βοηθά να διατηρείτε τη συσκευή σας ασφαλή και προστατεύει το απόρρητό σας.\nΤο εικονίδιο Εμπιστοσύνης θα εμφανίζεται μόνο όταν τα περιεχόμενα της σελίδας έχουν επαληθευτεί.</string>
-    <string name="trust_onboarding_learn_more">Μάθετε περισσότερα</string>
-    <string name="trust_onboarding_done">Το έπιασα</string>
     <string name="trust_restrict_usb_title">Περιορισμός USB</string>
     <string name="trust_restrict_usb_summary">Έλεγχος υποστήριξης για συνδέσεις USB, όπως ακουστικά, συσκευές αποθήκευσης, εισόδου (ποντίκια, πληκτρολόγια, χειριστήρια) και ADB</string>
     <string name="trust_restrict_usb_always">Να μην επιτρέπονται συνδέσεις USB</string>

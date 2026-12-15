@@ -48,6 +48,13 @@
     <string name="light_brightness_title">亮度級別</string>
     <string name="light_brightness_normal">一般</string>
     <string name="light_brightness_zen">勿干擾模式</string>
+    <string name="accessories_accessory_enabled_title">已啟用</string>
+    <string name="accessories_accessory_name_title">名稱</string>
+    <string name="accessories_accessory_status_title">狀態</string>
+    <string name="accessories_accessory_status_disabled">已停用</string>
+    <string name="accessories_accessory_status_enabled">已啟用</string>
+    <string name="accessories_battery_status_charging">充電中</string>
+    <string name="accessories_bluetooth_required_turn_on">開啟</string>
     <string name="charging_control_title">充電控制</string>
     <string name="charging_control_enable_title">啟用充電控制</string>
     <string name="charging_control_mode_title">充電模式</string>
@@ -513,10 +520,6 @@
     <string name="trust_warnings_alerts_intro">您可以選擇需要警告的安全問題。為了您的安全起見, 建議啟用所有警報</string>
     <string name="trust_warnings_selinux">SELinux 狀態</string>
     <string name="trust_warnings_keys">編譯簽名</string>
-    <string name="trust_onboarding_title">歡迎使用安全中心</string>
-    <string name="trust_onboarding_description">安全中心能保障您的裝置安全性和您的隱私。\n安全圖示只有當頁面的內容已獲驗證才會顯示。</string>
-    <string name="trust_onboarding_learn_more">瞭解更多</string>
-    <string name="trust_onboarding_done">明白了</string>
     <string name="trust_restrict_usb_title">限制 USB</string>
     <string name="trust_restrict_usb_summary">對 USB 連線的控制支援，如耳機、儲存裝置、輸入裝置 (滑鼠、鍵盤、手把) 與 ADB</string>
     <string name="trust_restrict_usb_always">拒絕 USB 連線</string>

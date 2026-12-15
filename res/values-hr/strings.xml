@@ -47,6 +47,12 @@
     <string name="light_brightness_title">Nivo osvjetljenja</string>
     <string name="light_brightness_normal">Normalan</string>
     <string name="light_brightness_zen">Ne smetaj</string>
+    <string name="accessories_accessory_enabled_title">Omogućeno</string>
+    <string name="accessories_accessory_name_title">Naziv</string>
+    <string name="accessories_accessory_status_disabled">Onemogućeno</string>
+    <string name="accessories_accessory_status_enabled">Omogućeno</string>
+    <string name="accessories_battery_status_charging">Punjenje</string>
+    <string name="accessories_bluetooth_required_turn_on">Uključi</string>
     <string name="battery_light_title">Baterijsko svjetlo</string>
     <string name="battery_low_pulse_title">Pulsiraj ako je baterija slaba</string>
     <string name="battery_light_full_charge_disabled_title">Isključi kada se potpuno napuni</string>

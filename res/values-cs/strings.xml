@@ -49,6 +49,13 @@
     <string name="light_brightness_title">Úrovně jasu</string>
     <string name="light_brightness_normal">Normální</string>
     <string name="light_brightness_zen">Nerušit</string>
+    <string name="accessories_accessory_enabled_title">Povoleno</string>
+    <string name="accessories_accessory_name_title">Jméno</string>
+    <string name="accessories_accessory_status_title">Stav</string>
+    <string name="accessories_accessory_status_disabled">Zakázáno</string>
+    <string name="accessories_accessory_status_enabled">Povoleno</string>
+    <string name="accessories_battery_status_charging">Nabíjení</string>
+    <string name="accessories_bluetooth_required_turn_on">Zapnout</string>
     <string name="charging_control_title">Ovládání nabíjení</string>
     <string name="charging_control_enable_title">Povolit ovládání nabíjení</string>
     <string name="charging_control_mode_title">Režim nabíjení</string>
@@ -516,10 +523,6 @@
     <string name="trust_warnings_alerts_intro">Můžete vybrat bezpečnostní problémy, na které chcete upozornit. Pro vaši bezpečnost doporučujeme povolit všechna upozornění</string>
     <string name="trust_warnings_selinux">Stav SELinux</string>
     <string name="trust_warnings_keys">Podpis sestavení</string>
-    <string name="trust_onboarding_title">Seznámení s Trust</string>
-    <string name="trust_onboarding_description">Trust pomáhá udržovat vaše zařízení bezpečné a chrání vaše soukromí.\nIkona Trust se zobrazí pouze tehdy, když byl obsah stránky ověřen.</string>
-    <string name="trust_onboarding_learn_more">Dozvědět se více</string>
-    <string name="trust_onboarding_done">Chápu</string>
     <string name="trust_restrict_usb_title">Omezit USB</string>
     <string name="trust_restrict_usb_summary">Podpora ovládání připojení USB, jako jsou sluchátka, úložná zařízení, vstupy (myši, klávesnice, herní ovladače) a ADB</string>
     <string name="trust_restrict_usb_always">Zamítnout připojení USB</string>

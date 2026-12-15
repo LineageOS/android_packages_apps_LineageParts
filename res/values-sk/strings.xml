@@ -47,6 +47,13 @@
     <string name="light_brightness_title">Úrovne jasu</string>
     <string name="light_brightness_normal">Normalny</string>
     <string name="light_brightness_zen">Režim Nerušiť</string>
+    <string name="accessories_accessory_enabled_title">Povolené</string>
+    <string name="accessories_accessory_name_title">Meno</string>
+    <string name="accessories_accessory_status_title">Stav</string>
+    <string name="accessories_accessory_status_disabled">Zakázané</string>
+    <string name="accessories_accessory_status_enabled">Povolené</string>
+    <string name="accessories_battery_status_charging">Nabíjanie</string>
+    <string name="accessories_bluetooth_required_turn_on">Zapnúť</string>
     <string name="battery_light_title">Ukazovateľ batérie</string>
     <string name="battery_low_pulse_title">Blikať, keď je batéria vybitá</string>
     <string name="battery_light_full_charge_disabled_title">Vypnúť pri úplnom nabití</string>
@@ -481,10 +488,6 @@
     <string name="trust_warnings_alerts_intro">Môžete si vybrať problémy s bezpečnosťou, na ktoré chcete byť upozornený. Pre vašu bezpečnosť sa odporúča zapnúť všetky upozornenia</string>
     <string name="trust_warnings_selinux">Stav SELinux</string>
     <string name="trust_warnings_keys">Podpis zostavenia</string>
-    <string name="trust_onboarding_title">Zoznámte sa s Trust</string>
-    <string name="trust_onboarding_description">Trust pomáha udržiavať vaše zariadenie v bezpečí a chráni vaše súkromie.\nZobrazí sa ikona Trust, ktorá vám pomôže kontrolovať bezpečnosť obsahu.</string>
-    <string name="trust_onboarding_learn_more">Zistiť viac</string>
-    <string name="trust_onboarding_done">Chápem</string>
     <string name="trust_restrict_usb_title">Obmedziť USB</string>
     <string name="sms_security_check_limit_title">Obmedzenie správ SMS</string>
     <string name="sms_security_check_limit_summary">Aplikácie môžu odoslať len %s správ za minút, pred vyžiadaním potvrdenia</string>

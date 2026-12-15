@@ -48,6 +48,13 @@
     <string name="light_brightness_title">Ljusstyrka</string>
     <string name="light_brightness_normal">Normal</string>
     <string name="light_brightness_zen">Stör ej</string>
+    <string name="accessories_accessory_enabled_title">Aktiverad</string>
+    <string name="accessories_accessory_name_title">Namn</string>
+    <string name="accessories_accessory_status_title">Status</string>
+    <string name="accessories_accessory_status_disabled">Avaktiverad</string>
+    <string name="accessories_accessory_status_enabled">Aktiverad</string>
+    <string name="accessories_battery_status_charging">Laddar</string>
+    <string name="accessories_bluetooth_required_turn_on">Sätt på</string>
     <string name="charging_control_title">Laddningskontroll</string>
     <string name="charging_control_enable_title">Aktivera laddningskontroll</string>
     <string name="charging_control_mode_title">Laddningsläge</string>
@@ -463,10 +470,6 @@
     <string name="trust_warnings_alerts_intro">Du kan välja vilka säkerhetshål du vill bli varnad om. För säkerhets skull är det rekommenderat att aktivera alla varningar.</string>
     <string name="trust_warnings_selinux">SELinux-status</string>
     <string name="trust_warnings_keys">Versionssignatur</string>
-    <string name="trust_onboarding_title">Säg hej till Trust</string>
-    <string name="trust_onboarding_description">Trust hjälper dig att hålla din enhet säker och skydda din sekretess.\nTrust-ikonen visas endast när innehållet på sidan har verifierats.</string>
-    <string name="trust_onboarding_learn_more">Mer information</string>
-    <string name="trust_onboarding_done">Jag förstår</string>
     <string name="trust_restrict_usb_title">Begränsa USB</string>
     <string name="trust_restrict_usb_always">Neka USB-anslutningar</string>
     <string name="trust_restrict_usb_keyguard">Tillåt USB-anslutningar när enheten är upplåst</string>

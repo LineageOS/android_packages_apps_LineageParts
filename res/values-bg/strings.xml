@@ -49,6 +49,13 @@
     <string name="light_brightness_title">Нива на яркост</string>
     <string name="light_brightness_normal">Нормално</string>
     <string name="light_brightness_zen">Не безпокойте</string>
+    <string name="accessories_accessory_enabled_title">Активирано</string>
+    <string name="accessories_accessory_name_title">Име</string>
+    <string name="accessories_accessory_status_title">Статус</string>
+    <string name="accessories_accessory_status_disabled">Деактивирано</string>
+    <string name="accessories_accessory_status_enabled">Активирано</string>
+    <string name="accessories_battery_status_charging">Зареждане</string>
+    <string name="accessories_bluetooth_required_turn_on">Включване</string>
     <string name="charging_control_title">Контрол на зареждането</string>
     <string name="charging_control_enable_title">Активирай контрол на зареждането</string>
     <string name="charging_control_mode_title">Режим на зареждане</string>
@@ -518,10 +525,6 @@
     <string name="trust_warnings_alerts_intro">Можете да изберете да бъдете предупреждавани за проблеми със сигурността. За ваша безопасност се препоръчва се да разрешите всички предупреждения</string>
     <string name="trust_warnings_selinux">SELinux статус</string>
     <string name="trust_warnings_keys">Създавани на подпис</string>
-    <string name="trust_onboarding_title">Кажи здравей на Trust</string>
-    <string name="trust_onboarding_description">Trust Ви помага да защитите устройството и вашата поверителност. \n Иконата ще се показва само когато съдържанието на страницата е проверено.</string>
-    <string name="trust_onboarding_learn_more">Научете повече</string>
-    <string name="trust_onboarding_done">Разбрано</string>
     <string name="trust_restrict_usb_title">Забраняване на USB</string>
     <string name="trust_restrict_usb_summary">Контролирайте подръжката на връзки с USB като слушалки, устройства за съхранение, въвеждане (мишки, клавиатури, контролери) и ADB</string>
     <string name="trust_restrict_usb_always">Отказ на USB свързване</string>

@@ -43,6 +43,12 @@
     <string name="pulse_speed_normal">Normal</string>
     <string name="pulse_speed_slow">Langsom</string>
     <string name="pulse_speed_very_slow">Veldig langsom</string>
+    <string name="accessories_accessory_enabled_title">Aktivert</string>
+    <string name="accessories_accessory_name_title">Navn</string>
+    <string name="accessories_accessory_status_disabled">Deaktivert</string>
+    <string name="accessories_accessory_status_enabled">Aktivert</string>
+    <string name="accessories_battery_status_charging">Lader</string>
+    <string name="accessories_bluetooth_required_turn_on">Slå på</string>
     <string name="battery_light_title">Batterilys</string>
     <string name="battery_low_pulse_title">Pulsér ved lavt batterinivå</string>
     <string name="battery_light_list_title">Farger</string>

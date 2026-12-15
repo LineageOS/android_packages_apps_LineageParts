@@ -47,6 +47,13 @@
     <string name="light_brightness_title">ระดับความสว่าง</string>
     <string name="light_brightness_normal">ปกติ</string>
     <string name="light_brightness_zen">ห้ามรบกวน</string>
+    <string name="accessories_accessory_enabled_title">เปิดใช้งาน</string>
+    <string name="accessories_accessory_name_title">ชื่อ</string>
+    <string name="accessories_accessory_status_title">สถานะ</string>
+    <string name="accessories_accessory_status_disabled">ปิดการใช้งาน</string>
+    <string name="accessories_accessory_status_enabled">เปิดใช้งาน</string>
+    <string name="accessories_battery_status_charging">กำลังชาร์จ</string>
+    <string name="accessories_bluetooth_required_turn_on">เปิดใช้งาน</string>
     <string name="battery_light_title">ไฟแบตเตอรี่</string>
     <string name="battery_low_pulse_title">กระพริบเมื่อแบตเตอรี่ต่ำ</string>
     <string name="battery_light_full_charge_disabled_title">ปิดเมื่อชาร์จเต็ม</string>
@@ -469,10 +476,6 @@
     <string name="trust_warnings_alerts_intro">คุณสามารถเลือกปัญหาด้านความปลอดภัยที่คุณต้องการได้รับการเตือน เพื่อความปลอดภัยของคุณขอแนะนำให้เปิดใช้งานการแจ้งเตือนทั้งหมด</string>
     <string name="trust_warnings_selinux">สถานะ SELinux</string>
     <string name="trust_warnings_keys">ลายเซ็นบิลด์</string>
-    <string name="trust_onboarding_title">ทักทายกับเชื่อถือ</string>
-    <string name="trust_onboarding_description">Trust ช่วยให้คุณรักษาอุปกรณ์ของคุณให้ปลอดภัยและปกป้องความเป็นส่วนตัวของคุณ\nไอคอน Trust จะปรากฏเฉพาะเมื่อเนื้อหาของหน้านั้นผ่านการตรวจสอบแล้ว</string>
-    <string name="trust_onboarding_learn_more">เรียนรู้เพิ่มเติม</string>
-    <string name="trust_onboarding_done">เข้าใจแล้ว</string>
     <string name="trust_restrict_usb_title">จำกัด USB</string>
     <string name="sms_security_check_limit_title">ขีดจำกัดข้อความสูงสุด</string>
     <string name="sms_security_check_limit_summary">แอปสามารถส่ง %s ข้อความ ในเวลา 1 นาที ก่อนที่จะต้องการการยืนยัน</string>

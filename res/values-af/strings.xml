@@ -43,6 +43,12 @@
     <string name="pulse_speed_normal">Normaal</string>
     <string name="pulse_speed_slow">Stadig</string>
     <string name="pulse_speed_very_slow">Baie stadig</string>
+    <string name="accessories_accessory_enabled_title">Geaktiveer</string>
+    <string name="accessories_accessory_name_title">Naam</string>
+    <string name="accessories_accessory_status_disabled">Gedeaktiveer</string>
+    <string name="accessories_accessory_status_enabled">Geaktiveer</string>
+    <string name="accessories_battery_status_charging">Laai tans</string>
+    <string name="accessories_bluetooth_required_turn_on">Skakel aan</string>
     <string name="battery_light_title">Battery liggie</string>
     <string name="battery_low_pulse_title">Flikker wanneer battery laag is</string>
     <string name="battery_light_list_title">Kleure</string>

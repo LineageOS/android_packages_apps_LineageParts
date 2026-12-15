@@ -38,6 +38,13 @@
     <string name="pulse_speed_slow">慢</string>
     <string name="light_brightness_title">亮度級別</string>
     <string name="light_brightness_zen">勿擾模式</string>
+    <string name="accessories_accessory_enabled_title">已啟用</string>
+    <string name="accessories_accessory_name_title">名稱</string>
+    <string name="accessories_accessory_status_title">狀態</string>
+    <string name="accessories_accessory_status_disabled">已停用</string>
+    <string name="accessories_accessory_status_enabled">已啟用</string>
+    <string name="accessories_battery_status_charging">正在充電</string>
+    <string name="accessories_bluetooth_required_turn_on">開啟</string>
     <string name="charging_control_title">充電控制</string>
     <string name="charging_control_enable_title">啟用充電控制</string>
     <string name="charging_control_mode_title">充電模式</string>
@@ -209,6 +216,7 @@
     <string name="status_bar_quick_qs_pulldown_off">關閉</string>
     <string name="status_bar_quick_qs_pulldown_left">左</string>
     <string name="status_bar_quick_qs_pulldown_right">右</string>
+    <string name="status_bar_system_icons_title">系統圖示</string>
     <string name="status_bar_clock_title">時鐘</string>
     <string name="status_bar_clock_show_seconds_title">顯示秒數</string>
     <string name="status_bar_clock_show_seconds_summary">顯示時、分、秒</string>
@@ -322,9 +330,6 @@
     <string name="trust_warnings_alerts_intro">你可選擇希望獲提示的安全問題。為保障安全，建議啟用所有警示功能。</string>
     <string name="trust_warnings_selinux">SELinux 狀態</string>
     <string name="trust_warnings_keys">建構簽章</string>
-    <string name="trust_onboarding_title">歡迎使用安全中心</string>
-    <string name="trust_onboarding_description">Trust 有助你保障裝置安全及保護個人私隱。\n只有當頁面內容已通過驗證時，Trust 圖示才會顯示。</string>
-    <string name="trust_onboarding_learn_more">瞭解更多</string>
     <string name="trust_restrict_usb_summary">控制 USB 連接的支援，包括耳機、儲存裝置、輸入裝置（滑鼠、鍵盤、搖桿）及 ADB</string>
     <string name="trust_restrict_usb_always">拒絕 USB 連線</string>
     <string name="trust_restrict_usb_keyguard">解鎖時允許 USB 連接</string>

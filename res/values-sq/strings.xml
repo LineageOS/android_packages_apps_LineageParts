@@ -49,6 +49,13 @@
     <string name="light_brightness_title">Niveli i ndriçimit</string>
     <string name="light_brightness_normal">Normale</string>
     <string name="light_brightness_zen">Mos Më Shqetëso</string>
+    <string name="accessories_accessory_enabled_title">E aktivizuar</string>
+    <string name="accessories_accessory_name_title">Emri</string>
+    <string name="accessories_accessory_status_title">Gjëndja</string>
+    <string name="accessories_accessory_status_disabled">E çaktivizuar</string>
+    <string name="accessories_accessory_status_enabled">E aktivizuar</string>
+    <string name="accessories_battery_status_charging">Duke u karikuar</string>
+    <string name="accessories_bluetooth_required_turn_on">ndize</string>
     <string name="charging_control_title">Kontrolli i karikimit</string>
     <string name="charging_control_enable_title">Aktivizo kontrollin e karikimit</string>
     <string name="charging_control_mode_title">Modaliteti i karikimit</string>
@@ -525,10 +532,6 @@
     <string name="trust_warnings_alerts_intro">Ju mund të zgjidhni se për cilat probleme sigurie të njoftoheni. Për sigurinë tuaj, sygjerohet të aktivizohen të gjitha</string>
     <string name="trust_warnings_selinux">Gjendja e SELinux</string>
     <string name="trust_warnings_keys">Shënjimi i ndërtimit</string>
-    <string name="trust_onboarding_title">Mirëprit Trust</string>
-    <string name="trust_onboarding_description">Trust të ndihmon të kesh paisjen tuaj të sigurtë dhe mbron privatësinë tënde.\n Ikona e Trust do të shfaqet vetëm kur përmbajtja e faqes të verifikohet.</string>
-    <string name="trust_onboarding_learn_more">Mëso më shumë</string>
-    <string name="trust_onboarding_done">E kuptova</string>
     <string name="trust_restrict_usb_title">Kufizo USB</string>
     <string name="trust_restrict_usb_summary">Kontrollo mbështetjen për lidhjet USB si kufjet, pajisjet ruajtëse, hyrjen (mice, keyboards, joysticks) dhe ADB</string>
     <string name="trust_restrict_usb_always">Refuzoni lidhjet USB</string>
