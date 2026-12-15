@@ -207,6 +207,7 @@
     <string name="status_bar_quick_qs_pulldown_off">關閉</string>
     <string name="status_bar_quick_qs_pulldown_left">左</string>
     <string name="status_bar_quick_qs_pulldown_right">右</string>
+    <string name="status_bar_system_icons_title">系統圖示</string>
     <string name="status_bar_clock_title">時鐘</string>
     <string name="status_bar_clock_show_seconds_title">顯示秒數</string>
     <string name="status_bar_clock_show_seconds_summary">顯示時、分、秒</string>
