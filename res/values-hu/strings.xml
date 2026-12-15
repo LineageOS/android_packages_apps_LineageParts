@@ -49,6 +49,13 @@
     <string name="light_brightness_title">Fényerősség</string>
     <string name="light_brightness_normal">Normál</string>
     <string name="light_brightness_zen">Ne zavarjanak (DND)</string>
+    <string name="accessories_accessory_enabled_title">Engedélyezve</string>
+    <string name="accessories_accessory_name_title">Név</string>
+    <string name="accessories_accessory_status_title">Állapot</string>
+    <string name="accessories_accessory_status_disabled">Letiltva</string>
+    <string name="accessories_accessory_status_enabled">Engedélyezve</string>
+    <string name="accessories_battery_status_charging">Töltés</string>
+    <string name="accessories_bluetooth_required_turn_on">Bekapcsolás</string>
     <string name="charging_control_title">Kontrollált töltés</string>
     <string name="charging_control_enable_title">Itt engedélyezheti az ellenőrzött töltést</string>
     <string name="charging_control_mode_title">A töltés módja</string>
@@ -528,10 +535,6 @@
     <string name="trust_warnings_alerts_intro">Kiválaszthatja azokat a biztonsági eseményeket, amikről értesítést kíván kapni. Saját biztonsága érdekében ajánlott, hogy engedélyezze az összes figyelmeztetést</string>
     <string name="trust_warnings_selinux">SELinux állapota</string>
     <string name="trust_warnings_keys">A kiadás aláírása</string>
-    <string name="trust_onboarding_title">Üdvözölje a Trust-ot</string>
-    <string name="trust_onboarding_description">A Trust segít, hogy készüléke biztonságos legyen, és védi személyes adatait.\nAmikor Trust ikon jelenik meg, akkor segítséget kap ellenőrizni a tartalmak biztonságosságát.</string>
-    <string name="trust_onboarding_learn_more">Tudjon meg többet</string>
-    <string name="trust_onboarding_done">Rendben</string>
     <string name="trust_restrict_usb_title">Az USB korlátozása</string>
     <string name="trust_restrict_usb_summary">Az USB-csatlakozások, mint fejhallgatók, tárhelyek, beviteli eszközök (egér, billentyű, botkormány) és ADB vezérlése</string>
     <string name="trust_restrict_usb_always">Az USB-kapcsolatok tiltása</string>

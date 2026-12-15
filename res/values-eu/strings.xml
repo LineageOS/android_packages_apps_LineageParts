@@ -47,6 +47,13 @@
     <string name="light_brightness_title">Distira maila</string>
     <string name="light_brightness_normal">Normala</string>
     <string name="light_brightness_zen">Ez molestatu</string>
+    <string name="accessories_accessory_enabled_title">Gaituta</string>
+    <string name="accessories_accessory_name_title">Izena</string>
+    <string name="accessories_accessory_status_title">Egoera</string>
+    <string name="accessories_accessory_status_disabled">Desgaituta</string>
+    <string name="accessories_accessory_status_enabled">Gaituta</string>
+    <string name="accessories_battery_status_charging">Kargatzen</string>
+    <string name="accessories_bluetooth_required_turn_on">Piztu</string>
     <string name="battery_light_title">Bateria adierazlea</string>
     <string name="battery_low_pulse_title">Led-a bateria baxu dagoenean</string>
     <string name="battery_light_list_title">Koloreak</string>
@@ -453,10 +460,6 @@ Informazio hau gailuaren abio bakoitzean bidaltzen da.\n\nBidalitako informazioa
     <string name="trust_warnings_alerts_intro">Segurtasun arazoak aukeratu ditzakezu hauen abisua jasotzeko. Zure segurtasunagatik alerta guztiak gaitzea aholkatzen da</string>
     <string name="trust_warnings_selinux">SELinux egoera</string>
     <string name="trust_warnings_keys">Konpilazioaren sinadura</string>
-    <string name="trust_onboarding_title">Hona hemen Trust</string>
-    <string name="trust_onboarding_description">Trust-ek zure gailua seguru mantentzen eta zure pribatutasuna babesten laguntzen dizu.\nTrust ikonoa orriaren edukian egiaztatu direnean agertuko da besterik ez.</string>
-    <string name="trust_onboarding_learn_more">Ikasi gehiago</string>
-    <string name="trust_onboarding_done">Ulertu dut</string>
     <string name="trust_restrict_usb_title">Murriztu USB</string>
     <string name="sms_security_check_limit_title">SMS mezuen muga</string>
     <string name="sms_security_check_limit_summary">Aplikazioek %s mezu bidali ditzakete minutu batean berrespena eskatu aurretik</string>

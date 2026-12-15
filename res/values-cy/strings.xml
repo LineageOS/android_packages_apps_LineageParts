@@ -49,6 +49,13 @@
     <string name="light_brightness_title">Lefelau disgleirdeb</string>
     <string name="light_brightness_normal">Arferol</string>
     <string name="light_brightness_zen">Dim Tarfu</string>
+    <string name="accessories_accessory_enabled_title">Wedi\'i alluogi</string>
+    <string name="accessories_accessory_name_title">Enw</string>
+    <string name="accessories_accessory_status_title">Statws</string>
+    <string name="accessories_accessory_status_disabled">Wedi\'i analluogi</string>
+    <string name="accessories_accessory_status_enabled">Wedi\'i alluogi</string>
+    <string name="accessories_battery_status_charging">Yn gwefru</string>
+    <string name="accessories_bluetooth_required_turn_on">Troi ymlaen</string>
     <string name="charging_control_title">Rheolaeth gwefru</string>
     <string name="charging_control_enable_title">Galluogi rheolaeth gwefru</string>
     <string name="charging_control_mode_title">Modd gwefru</string>
@@ -519,10 +526,6 @@
     <string name="trust_warnings_alerts_intro">Gellir dewis y materion diogelwch rwyt am gael dy rybuddio amdanynt. Argymhellir dy fod yn galluogi pob rhybudd.</string>
     <string name="trust_warnings_selinux">Statws SELinux</string>
     <string name="trust_warnings_keys">Llofnod adeiledd</string>
-    <string name="trust_onboarding_title">Croeso i Trust</string>
-    <string name="trust_onboarding_description">Mae Trust yn dy helpu i gadw dy ddyfais yn ddiogel a gwarchod dy breifatrwydd.\nBydd eicon Trust ond yn ymddangos pan mae cynnwys y dudalen wedi\'i wirio.</string>
-    <string name="trust_onboarding_learn_more">Dysgu mwy</string>
-    <string name="trust_onboarding_done">Deall yn iawn</string>
     <string name="trust_restrict_usb_title">Cyfyngu USB</string>
     <string name="trust_restrict_usb_summary">Rheoli cefnogaeth ar gyfer cysylltiadau USB fel clustffonau, dyfeisiau storio, mewnbynnau (bysellfwrdd, llygoden, ffon reoli), ac ADB</string>
     <string name="trust_restrict_usb_always">Gwrthod cysylltiadau USB</string>

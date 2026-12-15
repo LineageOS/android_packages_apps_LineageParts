@@ -48,6 +48,13 @@
     <string name="light_brightness_title">مستويات السطوع</string>
     <string name="light_brightness_normal">عادي</string>
     <string name="light_brightness_zen">عدم الإزعاج</string>
+    <string name="accessories_accessory_enabled_title">مفعل</string>
+    <string name="accessories_accessory_name_title">الاسم</string>
+    <string name="accessories_accessory_status_title">الحالة</string>
+    <string name="accessories_accessory_status_disabled">معطّل</string>
+    <string name="accessories_accessory_status_enabled">مفعل</string>
+    <string name="accessories_battery_status_charging">يشحن</string>
+    <string name="accessories_bluetooth_required_turn_on">تشغيل</string>
     <string name="battery_light_title">ضوء البطارية</string>
     <string name="battery_low_pulse_title">نبض عند انخفاض مستوى البطارية</string>
     <string name="battery_light_full_charge_disabled_title">الإيقاف عند اكتمال الشحن</string>
@@ -481,10 +488,6 @@
     <string name="trust_warnings_alerts_intro">يمكنك تحديد المشاكل الأمنية التي سيتم تنبيهك عنها. لسلامتك، من المستحسن تمكين كافة التنبيهات</string>
     <string name="trust_warnings_selinux">حالة SELinux</string>
     <string name="trust_warnings_keys">توقيع البناء</string>
-    <string name="trust_onboarding_title">قل مرحباً للائتمان</string>
-    <string name="trust_onboarding_description">يساعدك الائتمان في الحفاظ على أمان جهازك ويحمي خصوصيتك.\nيظهر رمز الائتمان لمساعدتك في التحقق من أمان المحتويات.</string>
-    <string name="trust_onboarding_learn_more">معرفة المزيد</string>
-    <string name="trust_onboarding_done">فهمت ذلك</string>
     <string name="trust_restrict_usb_title">تقييد USB</string>
     <string name="sms_security_check_limit_title">حد رسالة SMS</string>
     <string name="sms_security_check_limit_summary">التطبيقات يمكنها إرسال %s رسائل في 1 دقيقة قبل ان تتطلب التأكيد</string>

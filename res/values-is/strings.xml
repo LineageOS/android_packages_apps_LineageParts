@@ -48,6 +48,13 @@
     <string name="light_brightness_title">Birtustig</string>
     <string name="light_brightness_normal">Venjulegt</string>
     <string name="light_brightness_zen">Ekki ónáða</string>
+    <string name="accessories_accessory_enabled_title">Virkt</string>
+    <string name="accessories_accessory_name_title">Nafn</string>
+    <string name="accessories_accessory_status_title">Staða</string>
+    <string name="accessories_accessory_status_disabled">Óvirkt</string>
+    <string name="accessories_accessory_status_enabled">Virkt</string>
+    <string name="accessories_battery_status_charging">Í hleðslu</string>
+    <string name="accessories_bluetooth_required_turn_on">Kveikja</string>
     <string name="charging_control_mode_auto_summary">Greina sjálfvirkt hvenær eigi að byrja hleðslu út frá stilltum áminningum</string>
     <string name="charging_control_mode_custom_summary">Stilltu áætlaðan tíma að fullri hleðslu</string>
     <string name="charging_control_start_time_summary">Hleðslustýring virkjast þegar þú byrjar að hlaða eftir %s</string>
@@ -499,10 +506,6 @@
     <string name="trust_warnings_alerts_intro">Þú getur valið hvaða öryggisvandamál þú vilt fá aðvaranir um. Öryggis þíns vegna er mælt með að þú virkir allar aðvaranirnar</string>
     <string name="trust_warnings_selinux">Staða SELinux</string>
     <string name="trust_warnings_keys">Undirritun samsetningar</string>
-    <string name="trust_onboarding_title">Heilsaðu upp á Traust</string>
-    <string name="trust_onboarding_description">Traust hjálpar þér við að halda tækinu þínu öruggu og við að vernda persónulegar upplýsingar þínar.\nTáknmynd Trausts birtist einungis þegar efni síðunnar hefur verið sannreynt.</string>
-    <string name="trust_onboarding_learn_more">Kanna nánar</string>
-    <string name="trust_onboarding_done">Náði því</string>
     <string name="trust_restrict_usb_title">Takmarka USB</string>
     <string name="trust_restrict_usb_summary">Stjórnaðu stuðningi við USB-tengingar á borð við heyrnartól, geymslutæki, innslátt (mýs, lyklaborð, stýripinna) og ADB</string>
     <string name="trust_restrict_usb_always">Hafna USB-tengingum</string>

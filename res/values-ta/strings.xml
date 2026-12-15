@@ -49,6 +49,12 @@
     <string name="light_brightness_title">ஒளிர்வு நிலை</string>
     <string name="light_brightness_normal">இயல்பு</string>
     <string name="light_brightness_zen">தொல்லை செய்ய வேண்டாம்</string>
+    <string name="accessories_accessory_enabled_title">இயக்கப்பட்டது</string>
+    <string name="accessories_accessory_name_title">பெயர்</string>
+    <string name="accessories_accessory_status_disabled">முடக்கப்பட்டது</string>
+    <string name="accessories_accessory_status_enabled">இயக்கப்பட்டது</string>
+    <string name="accessories_battery_status_charging">மின்னூட்டுகிறது</string>
+    <string name="accessories_bluetooth_required_turn_on">இயக்குக</string>
     <string name="charging_control_title">மின்னூட்டல் கட்டுப்பாடு</string>
     <string name="charging_control_enable_title">மின்னூட்டல் கட்டுப்பாடை இயக்குக</string>
     <string name="charging_control_mode_title">மின்னூட்டல் முறை</string>
@@ -357,9 +363,6 @@
     <string name="touchscreen_gesture_swipe_up_stylus_title">எழுத்தாணி பயன்படுத்தி மேல்நோக்கித் தேய்க்கவும்</string>
     <string name="touchscreen_gesture_action_dialer">சுழற்றியைத் திறக்க</string>
     <string name="trust_feature_selinux">SEலினக்சு</string>
-    <string name="trust_onboarding_title">நம்பிக்கைக்கு வணக்கம் சொல்க</string>
-    <string name="trust_onboarding_learn_more">இன்னும் அறிக</string>
-    <string name="trust_onboarding_done">புரிந்தது</string>
     <string name="sms_security_check_limit_summary">செயலிகள் 1 நிமிடத்தில் %s குறுஞ்செய்திகளை உறுதிசெய்தல் தேவைப்படுவதற்கு முன் அனுப்ப இயலும்</string>
     <string name="sms_security_check_limit_always_confirm">எப்பொழுதும் உறுதி செய்க</string>
 </resources>

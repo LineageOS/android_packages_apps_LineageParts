@@ -49,6 +49,13 @@
     <string name="light_brightness_title">Parlaklık seviyesi</string>
     <string name="light_brightness_normal">Normal</string>
     <string name="light_brightness_zen">Rahatsız Etmeyin</string>
+    <string name="accessories_accessory_enabled_title">Etkin</string>
+    <string name="accessories_accessory_name_title">İsim</string>
+    <string name="accessories_accessory_status_title">Durum</string>
+    <string name="accessories_accessory_status_disabled">Devre dışı</string>
+    <string name="accessories_accessory_status_enabled">Etkin</string>
+    <string name="accessories_battery_status_charging">Şarj Oluyor</string>
+    <string name="accessories_bluetooth_required_turn_on">Aç</string>
     <string name="charging_control_title">Şarj kontrolü</string>
     <string name="charging_control_enable_title">Şarj kontrolünü etkinleştir</string>
     <string name="charging_control_mode_title">Şarj modu</string>
@@ -523,10 +530,6 @@
     <string name="trust_warnings_alerts_intro">Uyarılmak istediğiniz güvenlik sorunlarını seçebilirsiniz. Güvenliğiniz için tüm uyarıları etkinleştirmeniz önerilir</string>
     <string name="trust_warnings_selinux">SELinux durumu</string>
     <string name="trust_warnings_keys">Yapı imzası</string>
-    <string name="trust_onboarding_title">Trust\'a merhaba de</string>
-    <string name="trust_onboarding_description">Trust, cihazınızı güvende tutmanıza ve gizliliğinizi korumanıza yardımcı olur.\nTrust simgesi, sadece sayfanın içeriği doğrulandığında gösterilir.</string>
-    <string name="trust_onboarding_learn_more">Daha fazla bilgi</string>
-    <string name="trust_onboarding_done">Anladım</string>
     <string name="trust_restrict_usb_title">USB\'yi kısıtla</string>
     <string name="trust_restrict_usb_summary">Kulaklık, depolama, giriş cihazları (fareler, klavyeler, oyun çubukları) ve ADB gibi USB bağlantıları için kontrol desteği</string>
     <string name="trust_restrict_usb_always">USB bağlantılarını reddet</string>

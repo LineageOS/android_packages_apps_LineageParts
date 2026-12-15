@@ -47,6 +47,13 @@
     <string name="light_brightness_title">ಪ್ರಖರತೆ ಮಟ್ಟಗಳು</string>
     <string name="light_brightness_normal">ಸಾಧಾರಣ</string>
     <string name="light_brightness_zen">ನಿರಾಡಚಣೆ</string>
+    <string name="accessories_accessory_enabled_title">ಸಶಕ್ತ</string>
+    <string name="accessories_accessory_name_title">ಹೆಸರು</string>
+    <string name="accessories_accessory_status_title">ಸ್ಥಿತಿ</string>
+    <string name="accessories_accessory_status_disabled">ಅಶಕ್ತ</string>
+    <string name="accessories_accessory_status_enabled">ಸಶಕ್ತ</string>
+    <string name="accessories_battery_status_charging">ತುಂಬುತ್ತಿದೆ</string>
+    <string name="accessories_bluetooth_required_turn_on">ಆನ್ ಮಾಡು</string>
     <string name="battery_light_title">ಮಿಂತಿಣಿ ಬೆಳಕು</string>
     <string name="battery_low_pulse_title">ಬ್ಯಾಟರಿ ಕ್ಷೀಣಿಸಿದರೆ ಮಿಣುಕು</string>
     <string name="battery_light_list_title">ಬಣ್ಣಗಳು</string>
@@ -448,10 +455,6 @@
     <string name="trust_warnings_alerts_intro">ನಿಮ್ಮನ್ನು ಎಚ್ಚರಿಸಬೇಕಾದ ಭದ್ರತಾ ಸಮಸ್ಯೆಗಳನ್ನು ನೀವು ಆಯ್ಕೆ ಮಾಡಬಹುದು. ನಿಮ್ಮ ಸುರಕ್ಷತೆಗಾಗಿ, ಎಲ್ಲಾ ಎಚ್ಚರಿಕೆಗಳನ್ನು ಸಶಕ್ತಗೊಳಿಸಲು ಶಿಫಾರಸು ಮಾಡಲಾಗಿದೆ</string>
     <string name="trust_warnings_selinux">SELinux ಸ್ಥಿತಿ</string>
     <string name="trust_warnings_keys">ನಿರ್ಮಾಣ ರುಜು</string>
-    <string name="trust_onboarding_title">Trustಗೆ ಹಲೋ ಹೇಳಿ</string>
-    <string name="trust_onboarding_description">ನಿಮ್ಮ ಸಾಧನವನ್ನು ಸುರಕ್ಷಿತವಾಗಿಡಲು ಮತ್ತು ನಿಮ್ಮ ಗೌಪ್ಯತೆಯನ್ನು ರಕ್ಷಿಸಲು Trust ಸಹಾಯ ಮಾಡುತ್ತದೆ.\nಪುಟವನ್ನು ಪರಿಶೀಲಿಸಿದ ನಂತರವೇ Trust ಚಿಹ್ನೆ ಗೋಚರಿಸುವುದು.</string>
-    <string name="trust_onboarding_learn_more">ಇನ್ನಷ್ಟು ಕಲಿ</string>
-    <string name="trust_onboarding_done">ಸಿಕ್ಕಿತು</string>
     <string name="trust_restrict_usb_title">USB ನಿರ್ಬಂಧಿಸು</string>
     <string name="sms_security_check_limit_title">SMS ಸಂದೇಶ ಮಿತಿ</string>
     <string name="sms_security_check_limit_summary">೧ ನಿಮಿಷದಲ್ಲಿ ಆಪ್ಗಳು %s ಸಂದೇಶಗಳನ್ನು ಕಳುಹಿಸಬಹುದು, ನಂತರ ದೃಢೀಕರಣದ ಅಗತ್ಯವಿದೆ</string>

@@ -49,6 +49,13 @@
     <string name="light_brightness_title">Parlaqlıq səviyyəsi</string>
     <string name="light_brightness_normal">Normal</string>
     <string name="light_brightness_zen">Narahat Etmə</string>
+    <string name="accessories_accessory_enabled_title">Fəallaşdırıldı</string>
+    <string name="accessories_accessory_name_title">Ad</string>
+    <string name="accessories_accessory_status_title">Status</string>
+    <string name="accessories_accessory_status_disabled">Sıradan çıxarıldı</string>
+    <string name="accessories_accessory_status_enabled">Fəallaşdırıldı</string>
+    <string name="accessories_battery_status_charging">Dolur</string>
+    <string name="accessories_bluetooth_required_turn_on">İşə sal</string>
     <string name="charging_control_title">Doldurma nəzarəti</string>
     <string name="charging_control_enable_title">Doldurma nəzarətini fəallaşdır</string>
     <string name="charging_control_mode_title">Doldurma rejimi</string>
@@ -529,10 +536,6 @@
     <string name="trust_warnings_alerts_intro">Xəbərdarlıq almaq istədiyiniz güvənlik məsələlərini seçə bilərsiniz. Güvənlik üçün bütün xəbərdarlıqları fəallaşdırmağınız məsləhətdir</string>
     <string name="trust_warnings_selinux">SELinux statusu</string>
     <string name="trust_warnings_keys">Quruluş imzası</string>
-    <string name="trust_onboarding_title">Trust-a salam de</string>
-    <string name="trust_onboarding_description">Trust, cihazınızı güvəndə saxlamağa və məxfiliyinizi qorumağa kömək edir.\n Trust simgəsi, yalnız səhifənin məzmunu doğrulandığı zaman göstərilir.</string>
-    <string name="trust_onboarding_learn_more">Ətraflı öyrən</string>
-    <string name="trust_onboarding_done">Anladım</string>
     <string name="trust_restrict_usb_title">USB-ni məhdudlaşdır</string>
     <string name="trust_restrict_usb_summary">Qulaqlıq, depolama cihazları, giriş cihazları (maus, klaviatura, joystiklər) və ADB kimi USB bağlantıları üçün kontrol dəstəyi</string>
     <string name="trust_restrict_usb_always">USB bağlantılarını rədd et</string>

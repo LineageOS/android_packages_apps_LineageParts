@@ -49,6 +49,13 @@
     <string name="light_brightness_title">სიკაშკაშის დონეები</string>
     <string name="light_brightness_normal">ჩვეულებრივი</string>
     <string name="light_brightness_zen">არ შემაწუხო</string>
+    <string name="accessories_accessory_enabled_title">ჩართული</string>
+    <string name="accessories_accessory_name_title">სახელი</string>
+    <string name="accessories_accessory_status_title">მდგომარეობა</string>
+    <string name="accessories_accessory_status_disabled">გამორთული</string>
+    <string name="accessories_accessory_status_enabled">ჩართული</string>
+    <string name="accessories_battery_status_charging">იმუხტება</string>
+    <string name="accessories_bluetooth_required_turn_on">ჩართვა</string>
     <string name="charging_control_title">დამუხტვის მართვა</string>
     <string name="charging_control_enable_title">დამუხტვის მართვის ამოქმედება</string>
     <string name="charging_control_mode_title">დამუხტვის რეჟიმი</string>
@@ -522,10 +529,6 @@
     <string name="trust_warnings_alerts_intro">შეგიძლიათ შეარჩიოთ უსაფრთხოების საკითხები, რომელთა შესახებაც გსურთ მიიღოთ ცნობები. დაცულობისთვის სასურველია, ყველა ცნობა იყოს ჩართული.</string>
     <string name="trust_warnings_selinux">SELinux-მდგომარეობა</string>
     <string name="trust_warnings_keys">ანაწყობის ხელმოწერა</string>
-    <string name="trust_onboarding_title">მოგესალმებათ Trust</string>
-    <string name="trust_onboarding_description">Trust გეხმარებათ დაიცვათ თქვენი მოწყობილობა და პირადულობა.\n Trust-ხატულა მხოლოდ მაშინ გამოჩნდება, როცა გვერდის შიგთავსი სრულად დამოწმებული იქნება.</string>
-    <string name="trust_onboarding_learn_more">იხილეთ ვრცლად</string>
-    <string name="trust_onboarding_done">გასაგებია</string>
     <string name="trust_restrict_usb_title">შეიზღუდოს USB</string>
     <string name="trust_restrict_usb_summary">USB-შეერთების მართვა, როგორიცაა ყურსასმენები, მეხსიერების ან შემტანი მოწყობილობა (თაგვი, კლავიატურა, ჯოისტიკი) და ADB</string>
     <string name="trust_restrict_usb_always">უარი USB-შეერთებაზე</string>

@@ -44,6 +44,13 @@
     <string name="pulse_speed_slow">Amaẓay</string>
     <string name="pulse_speed_very_slow">Amaẓay aṭas</string>
     <string name="light_brightness_normal">Amagnu</string>
+    <string name="accessories_accessory_enabled_title">Irmed</string>
+    <string name="accessories_accessory_name_title">Isem</string>
+    <string name="accessories_accessory_status_title">Addad</string>
+    <string name="accessories_accessory_status_disabled">Yensa</string>
+    <string name="accessories_accessory_status_enabled">Irmed</string>
+    <string name="accessories_battery_status_charging">Ittɛemmiṛ</string>
+    <string name="accessories_bluetooth_required_turn_on">Rmed</string>
     <string name="battery_light_title">Tafat n uẓru</string>
     <string name="battery_low_pulse_title">Sablaw ma yenɣes wazṛu</string>
     <string name="battery_light_list_title">Initen</string>
@@ -307,8 +314,6 @@
     <string name="trust_feature_encryption_value_disabled">Yensa</string>
     <string name="trust_category_tools">Tabaḍnit</string>
     <string name="trust_warnings_selinux">Addad n SELinux</string>
-    <string name="trust_onboarding_learn_more">Issin ugar</string>
-    <string name="trust_onboarding_done">Gziɣ</string>
     <string name="sms_security_check_limit_title">Talast n yizen n SMS</string>
     <string name="sms_security_check_limit_always_confirm">Sentem yal tikkelt</string>
 </resources>

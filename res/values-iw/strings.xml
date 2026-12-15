@@ -49,6 +49,13 @@
     <string name="light_brightness_title">רמת בהירות</string>
     <string name="light_brightness_normal">רגילה</string>
     <string name="light_brightness_zen">לא להפריע</string>
+    <string name="accessories_accessory_enabled_title">מופעל</string>
+    <string name="accessories_accessory_name_title">שם</string>
+    <string name="accessories_accessory_status_title">מצב</string>
+    <string name="accessories_accessory_status_disabled">מושבת</string>
+    <string name="accessories_accessory_status_enabled">מופעל</string>
+    <string name="accessories_battery_status_charging">בטעינה</string>
+    <string name="accessories_bluetooth_required_turn_on">הפעל</string>
     <string name="charging_control_title">בקרת טעינה</string>
     <string name="charging_control_enable_title">הפעלת בקרת טעינה</string>
     <string name="charging_control_mode_title">מצב טעינה</string>
@@ -527,10 +534,6 @@
     <string name="trust_warnings_alerts_intro">באפשרותך לבחור בעיות האבטחה שיקפיצו התראות. למען בטיחותך, מומלץ להפעיל את כל ההתראות.</string>
     <string name="trust_warnings_selinux">מצב SELinux</string>
     <string name="trust_warnings_keys">חתימת בניה</string>
-    <string name="trust_onboarding_title">תגיד שלום ל־Trust (מערך האבטחה)</string>
-    <string name="trust_onboarding_description">Trust מסייע לשמור על אבטחת ההתקן ולהגן על פרטיותך.\nסמליל Trust יוצג רק כאשר תוכן הדף אומת.</string>
-    <string name="trust_onboarding_learn_more">מידע נוסף</string>
-    <string name="trust_onboarding_done">הבנתי</string>
     <string name="trust_restrict_usb_title">הגבלת USB</string>
     <string name="trust_restrict_usb_summary">שליטה בתמיכה בחיבורים דרך USB, כגון אוזניות, התקני אחסון, התקני קלט (עכברים, מקלדות, ג\'ויסטיקים) ו-ADB</string>
     <string name="trust_restrict_usb_always">מניעת חיבורי USB</string>

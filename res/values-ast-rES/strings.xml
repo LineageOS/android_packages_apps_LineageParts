@@ -20,6 +20,8 @@
     <string name="dialog_delete_message">¿Quies quitar l\'elementu seleicionáu?</string>
     <string name="brightness">Nivel del brillu</string>
     <string name="light_brightness_zen">Nun molestar</string>
+    <string name="accessories_accessory_name_title">Nome</string>
+    <string name="accessories_accessory_status_title">Estáu</string>
     <string name="charging_control_title">Control de la carga</string>
     <string name="charging_control_enable_title">Activar el control de la carga</string>
     <string name="charging_control_mode_title">Mou de la carga</string>
@@ -252,10 +254,6 @@
     <string name="trust_warnings_alerts_intro">Pues seleicionar los problemes de seguranza de los que quies recibir avisos. Pola to seguranza, aconséyase activar toles alertes</string>
     <string name="trust_warnings_selinux">Estáu de SELinux</string>
     <string name="trust_warnings_keys">Firma de la compilación</string>
-    <string name="trust_onboarding_title">Saluda a Trust</string>
-    <string name="trust_onboarding_description">Trust ayúdate a caltener el preséu seguru y protexe la to privacidá.\nL\'iconu de Trust namás apaez cuando\'l conteníu de la páxina se verificó.</string>
-    <string name="trust_onboarding_learn_more">Saber más</string>
-    <string name="trust_onboarding_done">Entendílo</string>
     <string name="trust_restrict_usb_title">Torgar l\'USB</string>
     <string name="trust_restrict_usb_summary">Controla la compatibilidá de les conexones USB como los auriculares, la entrada (mures, teclaos, mandos), l\'ADB y los preseos d\'almacenamientu</string>
     <string name="trust_restrict_usb_always">Negar les conexones USB</string>
