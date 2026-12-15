@@ -49,6 +49,13 @@
     <string name="light_brightness_title">Nivei di luminositât</string>
     <string name="light_brightness_normal">Normâl</string>
     <string name="light_brightness_zen">No Sta Disturbâ</string>
+    <string name="accessories_accessory_enabled_title">Ativât</string>
+    <string name="accessories_accessory_name_title">Non</string>
+    <string name="accessories_accessory_status_title">Stât</string>
+    <string name="accessories_accessory_status_disabled">Disativât</string>
+    <string name="accessories_accessory_status_enabled">Ativât</string>
+    <string name="accessories_battery_status_charging">In cjarie</string>
+    <string name="accessories_bluetooth_required_turn_on">Ative</string>
     <string name="charging_control_title">Control de cjarie</string>
     <string name="charging_control_enable_title">Abilite il control de cjarie</string>
     <string name="charging_control_mode_title">Modalitât di ricjarie</string>
@@ -518,10 +525,6 @@
     <string name="trust_warnings_alerts_intro">Tu puedis sielzi di vê avîs in merit a determinâts problemis di sigurece. Pe tô sigurece al è conseât ativâ ducj i avîs</string>
     <string name="trust_warnings_selinux">Stât di SELinux</string>
     <string name="trust_warnings_keys">Firme de compilazion</string>
-    <string name="trust_onboarding_title">Salude Trust</string>
-    <string name="trust_onboarding_description">Trust al jude a mantignî il to dispositîf sigûr e al protêç la tô riservatece.\nLa icone di Trust e vignarà fûr dome tal moment che e ven verificade la sigurece dai contignûts de pagjine.</string>
-    <string name="trust_onboarding_learn_more">Plui informazions</string>
-    <string name="trust_onboarding_done">Capît</string>
     <string name="trust_restrict_usb_title">Restrizions USB</string>
     <string name="trust_restrict_usb_summary">Controle il supuart pes conessions USB come i auricolârs, i dispositîfs di archiviazion, di input (mouse, tastieris, joysticks) e ADB</string>
     <string name="trust_restrict_usb_always">Dinee conessions USB</string>

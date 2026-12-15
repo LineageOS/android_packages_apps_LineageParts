@@ -47,6 +47,13 @@
     <string name="light_brightness_title">Kirkkauden taso</string>
     <string name="light_brightness_normal">Normaali</string>
     <string name="light_brightness_zen">Älä häiritse</string>
+    <string name="accessories_accessory_enabled_title">Käytössä</string>
+    <string name="accessories_accessory_name_title">Nimi</string>
+    <string name="accessories_accessory_status_title">Tila</string>
+    <string name="accessories_accessory_status_disabled">Pois käytöstä</string>
+    <string name="accessories_accessory_status_enabled">Käytössä</string>
+    <string name="accessories_battery_status_charging">Ladataan</string>
+    <string name="accessories_bluetooth_required_turn_on">Ota käyttöön</string>
     <string name="battery_light_title">Akun valo</string>
     <string name="battery_low_pulse_title">Vilku jos akku lähes tyhjä</string>
     <string name="battery_light_full_charge_disabled_title">Poista käytöstä, kun ladattu täyteen</string>
@@ -478,10 +485,6 @@
     <string name="trust_warnings_alerts_intro">Voit valita turvallisuusongelmat joista sinua varoitetaan. Turvallisuussyistä on suositeltavaa ottaa kaikki käyttöön</string>
     <string name="trust_warnings_selinux">SELinux-tila</string>
     <string name="trust_warnings_keys">Koontiversion allekirjoitus</string>
-    <string name="trust_onboarding_title">Toivota Trust tervetulleeksi</string>
-    <string name="trust_onboarding_description">Trust auttaa sinua pitämään laitteesi turvassa ja suojaa yksityisyyttäsi.\nTrust-kuvake näkyy vain kun sivun sisältö on varmistettu.</string>
-    <string name="trust_onboarding_learn_more">Lue lisää</string>
-    <string name="trust_onboarding_done">Selvä</string>
     <string name="trust_restrict_usb_title">Rajoita USB</string>
     <string name="sms_security_check_limit_title">Tekstiviestiraja</string>
     <string name="sms_security_check_limit_summary">Sovellukset voivat lähettää %s viestiä 1 minuutissa ennenkuin vahvistus vaaditaan</string>

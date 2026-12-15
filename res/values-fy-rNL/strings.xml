@@ -47,6 +47,13 @@
     <string name="light_brightness_title">Helderheidsnivo</string>
     <string name="light_brightness_normal">Normaal</string>
     <string name="light_brightness_zen">Net steure</string>
+    <string name="accessories_accessory_enabled_title">Ynskeakele</string>
+    <string name="accessories_accessory_name_title">Namme</string>
+    <string name="accessories_accessory_status_title">Steat</string>
+    <string name="accessories_accessory_status_disabled">Utskeakele</string>
+    <string name="accessories_accessory_status_enabled">Ynskeakele</string>
+    <string name="accessories_battery_status_charging">Dwaande mei opladen</string>
+    <string name="accessories_bluetooth_required_turn_on">Ynskeakelje</string>
     <string name="battery_light_title">Batterijljocht</string>
     <string name="battery_low_pulse_title">Knipperje by lege batterijspanning</string>
     <string name="battery_light_list_title">Kleuren</string>
@@ -457,10 +464,6 @@
     <string name="trust_warnings_alerts_intro">Jo kinne kieze foar hokker befeiligingsproblemen jo warskôge wurde wolle. Ut feilichheidsoerweagingen is it riedsum om alle warskôgingen yn te skeakeljen</string>
     <string name="trust_warnings_selinux">SELinux-steat</string>
     <string name="trust_warnings_keys">Build-hantekening</string>
-    <string name="trust_onboarding_title">Sis hallo tsjin Trust</string>
-    <string name="trust_onboarding_description">Trust helpt jo jo apparaat feilich te hâlden en jo privacy te beskermjen.\nIt Trust-piktogram wurdt allinnich toand as de ynhâld fan de side ferifiearre is.</string>
-    <string name="trust_onboarding_learn_more">Mear ynfo</string>
-    <string name="trust_onboarding_done">Ik begryp it</string>
     <string name="trust_restrict_usb_title">USB beheine</string>
     <string name="sms_security_check_limit_title">sms-berjochtenlimyt</string>
     <string name="sms_security_check_limit_summary">Apps kinne binnen 1 minút %s berjochten sûnder befêstiging ferstjoere</string>

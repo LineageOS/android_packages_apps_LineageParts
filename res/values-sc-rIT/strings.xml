@@ -49,6 +49,13 @@
     <string name="light_brightness_title">Livellos lugore</string>
     <string name="light_brightness_normal">Normale</string>
     <string name="light_brightness_zen">No istorbes</string>
+    <string name="accessories_accessory_enabled_title">Abilitadu</string>
+    <string name="accessories_accessory_name_title">Nùmene</string>
+    <string name="accessories_accessory_status_title">Istadu</string>
+    <string name="accessories_accessory_status_disabled">Disativadu</string>
+    <string name="accessories_accessory_status_enabled">Abilitadu</string>
+    <string name="accessories_battery_status_charging">Carrighende</string>
+    <string name="accessories_bluetooth_required_turn_on">Allughe</string>
     <string name="charging_control_title">Controllu de sa càrriga</string>
     <string name="charging_control_enable_title">Ativa su controllu de sa càrriga</string>
     <string name="charging_control_mode_title">Modalidade de càrriga</string>
@@ -523,10 +530,6 @@
     <string name="trust_warnings_alerts_intro">Podes seberare cales problemas de seguresa si depent sinnalare. Pro sa seguresa tua si cussìgiat de ativare totu is avvisos</string>
     <string name="trust_warnings_selinux">Istadu SELinux</string>
     <string name="trust_warnings_keys">Firma de sa cumpilatzione</string>
-    <string name="trust_onboarding_title">Connosche Trust</string>
-    <string name="trust_onboarding_description">Trust agiudat a mantènnere su dispositivu tuo seguru e amparat sa riservadesa tua.\nS\'icona de Trust at a essire cando sa seguresa de is cuntenutos est verificada.</string>
-    <string name="trust_onboarding_learn_more">Impara de prus</string>
-    <string name="trust_onboarding_done">AB</string>
     <string name="trust_restrict_usb_title">Restritzione USB</string>
     <string name="trust_restrict_usb_summary">Suportu de controllu pro connessiones USB comente auriculares, dispositivos de archiviatzione, de intrada (mouse, tecladu, joysticks) e ADB</string>
     <string name="trust_restrict_usb_always">Refuda is connessiones USB</string>

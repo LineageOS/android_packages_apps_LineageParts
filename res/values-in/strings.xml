@@ -48,6 +48,13 @@
     <string name="light_brightness_title">Tingkat kecerahan</string>
     <string name="light_brightness_normal">Normal</string>
     <string name="light_brightness_zen">Jangan Ganggu</string>
+    <string name="accessories_accessory_enabled_title">Dihidupkan</string>
+    <string name="accessories_accessory_name_title">Nama</string>
+    <string name="accessories_accessory_status_title">Status</string>
+    <string name="accessories_accessory_status_disabled">Dimatikan</string>
+    <string name="accessories_accessory_status_enabled">Dihidupkan</string>
+    <string name="accessories_battery_status_charging">Pengisian Daya</string>
+    <string name="accessories_bluetooth_required_turn_on">Hidupkan</string>
     <string name="charging_control_title">Kontrol pengisian daya</string>
     <string name="charging_control_enable_title">Aktifkan kontrol pengisian daya</string>
     <string name="charging_control_mode_title">Mode pengisian daya</string>
@@ -514,10 +521,6 @@
     <string name="trust_warnings_alerts_intro">Anda dapat memilih masalah keamanan yang ingin diperingatkan. Demi keamanan Anda, disarankan untuk mengaktifkan semua peringatan</string>
     <string name="trust_warnings_selinux">Status SELinux</string>
     <string name="trust_warnings_keys">Tanda tangan bentukan</string>
-    <string name="trust_onboarding_title">Katakan halo ke Trust</string>
-    <string name="trust_onboarding_description">Trust membantu Anda menjaga perangkat Anda tetap aman dan melindungi privasi Anda.\nIkon Trust hanya akan muncul ketika isi halaman telah diverifikasi.</string>
-    <string name="trust_onboarding_learn_more">Pelajari selengkapnya</string>
-    <string name="trust_onboarding_done">Mengerti</string>
     <string name="trust_restrict_usb_title">Batasi USB</string>
     <string name="trust_restrict_usb_always">Tolak koneksi USB</string>
     <string name="trust_restrict_usb_keyguard">Izinkan koneksi USB saat tidak terkunci</string>

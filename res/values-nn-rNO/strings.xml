@@ -49,6 +49,13 @@
     <string name="light_brightness_title">Lysstyrke</string>
     <string name="light_brightness_normal">Normal</string>
     <string name="light_brightness_zen">Ikkje forstyrr</string>
+    <string name="accessories_accessory_enabled_title">Slått på</string>
+    <string name="accessories_accessory_name_title">Namn</string>
+    <string name="accessories_accessory_status_title">Status</string>
+    <string name="accessories_accessory_status_disabled">Slått av</string>
+    <string name="accessories_accessory_status_enabled">Slått på</string>
+    <string name="accessories_battery_status_charging">Ladar</string>
+    <string name="accessories_bluetooth_required_turn_on">Slå på</string>
     <string name="charging_control_title">Ladestyring</string>
     <string name="charging_control_enable_title">Slå på ladestyring</string>
     <string name="charging_control_mode_title">Lademodus</string>
@@ -527,10 +534,6 @@
     <string name="trust_warnings_alerts_intro">Du kan velja kva for tryggleiksproblem du vil verta åtvara om. Me tilrår å slå på alle varsel.</string>
     <string name="trust_warnings_selinux">SELinux-status</string>
     <string name="trust_warnings_keys">Bygg-signatur</string>
-    <string name="trust_onboarding_title">Hels på Trust</string>
-    <string name="trust_onboarding_description">Trust hjelper deg med å halda eininga trygg og verna personvernet ditt.\nTrust-ikonet vert berre vist når innhaldet på sida har vorte stadfesta.</string>
-    <string name="trust_onboarding_learn_more">Lær meir</string>
-    <string name="trust_onboarding_done">Forstått</string>
     <string name="trust_restrict_usb_title">Avgrens USB</string>
     <string name="trust_restrict_usb_summary">Styr støtte for USB-tilkoplingar som øyreproppar, lagringseiningar, inndata (mus, tastatur, styrepinne) og ADB</string>
     <string name="trust_restrict_usb_always">Nekt USB-tilkoplingar</string>

@@ -48,6 +48,13 @@
     <string name="light_brightness_title">Niveles de brillo</string>
     <string name="light_brightness_normal">Normal</string>
     <string name="light_brightness_zen">No molestar</string>
+    <string name="accessories_accessory_enabled_title">Activado</string>
+    <string name="accessories_accessory_name_title">Nombre</string>
+    <string name="accessories_accessory_status_title">Estado</string>
+    <string name="accessories_accessory_status_disabled">Desactivado</string>
+    <string name="accessories_accessory_status_enabled">Activado</string>
+    <string name="accessories_battery_status_charging">Cargando</string>
+    <string name="accessories_bluetooth_required_turn_on">Encender</string>
     <string name="battery_light_title">Indicador de batería</string>
     <string name="battery_low_pulse_title">Parpadear con batería baja</string>
     <string name="battery_light_list_title">Colores</string>
@@ -462,10 +469,6 @@
     <string name="trust_warnings_alerts_intro">Puede seleccionar los problemas de seguridad de los que desea ser avisado. Para su seguridad, se recomienda habilitar todas las alertas</string>
     <string name="trust_warnings_selinux">Estado de SELinux</string>
     <string name="trust_warnings_keys">Firma de compilación</string>
-    <string name="trust_onboarding_title">Saluda a Trust</string>
-    <string name="trust_onboarding_description">Trust ayuda a mantener el dispositivo seguro y proteger su privacidad.\nEl icono de Trust sólo se mostrará cuando se haya verificado el contenido de la página.</string>
-    <string name="trust_onboarding_learn_more">Saber más</string>
-    <string name="trust_onboarding_done">Entiendo</string>
     <string name="trust_restrict_usb_title">Restringir USB</string>
     <string name="sms_security_check_limit_title">Límite de mensajes SMS</string>
     <string name="sms_security_check_limit_summary">Las aplicaciones pueden enviar %s mensajes en 1 minuto antes de solicitar confirmación</string>

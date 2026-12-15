@@ -49,6 +49,36 @@
     <string name="light_brightness_title">Nivells de lluminositat</string>
     <string name="light_brightness_normal">Normal</string>
     <string name="light_brightness_zen">No molestis</string>
+    <string name="accessories_title">Accessoris</string>
+    <string name="accessories_accessory_enabled_title">Habilitat</string>
+    <string name="accessories_accessory_name_title">Nom</string>
+    <string name="accessories_accessory_type_title">Tipus</string>
+    <string name="accessories_accessory_status_title">Estat</string>
+    <string name="accessories_accessory_battery_info_title">Informació de la bateria</string>
+    <string name="accessories_accessory_firmware_version_title">Versió del microprogramari</string>
+    <string name="accessories_accessory_data_link_info_id_bluetooth_le">Adreça Bluetooth de l\'accessori: %1$s</string>
+    <string name="accessories_accessory_data_link_info_id_usb">ID USB de l\'accessori: %1$s
+</string>
+    <string name="accessories_accessory_set_enabled_error">No s\'ha pogut commutar l\'accessori</string>
+    <string name="accessories_tile_keyboard">Teclat</string>
+    <string name="accessories_tile_stylus">Llapis òptic</string>
+    <string name="accessories_accessory_type_unknown">Desconegut</string>
+    <string name="accessories_accessory_type_keyboard">Teclat</string>
+    <string name="accessories_accessory_type_active_pen">Llapis actiu</string>
+    <string name="accessories_accessory_status_unknown">Desconegut</string>
+    <string name="accessories_accessory_status_disconnected">Desconnectat</string>
+    <string name="accessories_accessory_status_disabled">Deshabilitat</string>
+    <string name="accessories_accessory_status_enabled">Habilitat</string>
+    <string name="accessories_battery_status_unknown">Desconegut</string>
+    <string name="accessories_battery_status_charging">S\'està carregant</string>
+    <string name="accessories_battery_status_discharging">Descarregant-se</string>
+    <string name="accessories_battery_status_not_charging">No s\'està carregant</string>
+    <string name="accessories_bluetooth_required_title">Cal Bluetooth
+</string>
+    <string name="accessories_bluetooth_required_message">%s es connecta mitjançant Bluetooth. Activeu el Bluetooth per utilitzar-lo.</string>
+    <string name="accessories_bluetooth_required_turn_on">Activa</string>
+    <string name="accessories_bluetooth_off_title">El Bluetooth està desactivat</string>
+    <string name="accessories_bluetooth_off_message">No s\'ha dut a terme cap acció. %s no es connectarà fins que el Bluetooth estigui activat.</string>
     <string name="charging_control_title">Control de càrrega</string>
     <string name="charging_control_enable_title">Activa el control de càrrega</string>
     <string name="charging_control_mode_title">Mode de càrrega</string>
@@ -528,10 +558,6 @@
     <string name="trust_warnings_alerts_intro">Podeu seleccionar els problemes de seguretat dels que desitgeu que li advertim. Per a la vostra seguretat, es recomana activar totes les alertes</string>
     <string name="trust_warnings_selinux">Estat de SELinux</string>
     <string name="trust_warnings_keys">Signatura de compilació</string>
-    <string name="trust_onboarding_title">Digues hola a Trust</string>
-    <string name="trust_onboarding_description">Trust us ajuda a mantenir el dispositiu segur i protegir la privadesa.\nLa icona Trust només es mostrarà quan els continguts de la pàgina s\'hagin verificat.</string>
-    <string name="trust_onboarding_learn_more">Aprèn més</string>
-    <string name="trust_onboarding_done">D\'acord</string>
     <string name="trust_restrict_usb_title">Restringeix USB</string>
     <string name="trust_restrict_usb_summary">Suport de control per a connexions USB, com ara auriculars, dispositius d\'emmagatzematge, dispositius d\'entrada (ratolins, teclats, palanques de control) i ADB</string>
     <string name="trust_restrict_usb_always">Denega les connexions USB</string>
