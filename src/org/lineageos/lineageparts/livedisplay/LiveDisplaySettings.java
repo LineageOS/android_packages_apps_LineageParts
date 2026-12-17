@@ -197,7 +197,7 @@ public class LiveDisplaySettings extends SettingsPreferenceFragment implements S
         mLiveDisplay.setOnPreferenceChangeListener(this);
 
         mDisplayTemperature = findPreference(KEY_LIVE_DISPLAY_TEMPERATURE);
-        if (isNightDisplayAvailable) {
+        if (isNightDisplayAvailable || !mConfig.hasModeSupport()) {
             if (!mConfig.hasFeature(MODE_OUTDOOR)) {
                 liveDisplayPrefs.removePreference(mLiveDisplay);
             }
@@ -438,7 +438,8 @@ public class LiveDisplaySettings extends SettingsPreferenceFragment implements S
             if (!config.hasFeature(FEATURE_READING_ENHANCEMENT)) {
                 result.add(KEY_LIVE_DISPLAY_READING_ENHANCEMENT);
             }
-            if (ColorDisplayManager.isNightDisplayAvailable(context)) {
+            if (ColorDisplayManager.isNightDisplayAvailable(context)
+                    || !config.hasModeSupport()) {
                 if (!config.hasFeature(MODE_OUTDOOR)) {
                     result.add(KEY_LIVE_DISPLAY);
                 }
