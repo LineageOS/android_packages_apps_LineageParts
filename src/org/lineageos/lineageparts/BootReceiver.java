@@ -16,6 +16,7 @@ import android.util.Log;
 import androidx.preference.PreferenceManager;
 
 import org.lineageos.lineageparts.accessories.AccessoryTileService;
+import org.lineageos.lineageparts.camera.motor.CameraMotorService;
 import org.lineageos.lineageparts.contributors.ContributorsCloudFragment;
 import org.lineageos.lineageparts.gestures.TouchscreenGestureSettings;
 import org.lineageos.lineageparts.input.ButtonSettings;
@@ -50,6 +51,7 @@ public class BootReceiver extends BroadcastReceiver {
         ButtonSettings.restoreKeyDisabler(ctx);
         ButtonSettings.restoreKeySwapper(ctx);
         TouchscreenGestureSettings.restoreTouchscreenGestureStates(ctx);
+        CameraMotorService.startIfSupported(ctx);
     }
 
     private boolean hasRestoredTunable(Context context) {
