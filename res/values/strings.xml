@@ -730,4 +730,29 @@
     <string name="sms_security_check_limit_summary">Apps can send %s messages in 1 minute before requiring confirmation</string>
     <string name="sms_security_check_limit_summary_none">Apps are not allowed to send any messages without confirmation</string>
     <string name="sms_security_check_limit_always_confirm">Always confirm</string>
+
+    <!-- Camera motor -->
+    <string name="camera_motor_retry">Try again</string>
+    <string name="camera_motor_open_camera">Open camera</string>
+    <string name="camera_motor_calibrate">Calibrate</string>
+    <string name="camera_motor_error_title">Camera motor error</string>
+    <string name="camera_motor_error_unknown_message">An error occurred with the camera motor.</string>
+    <string name="camera_motor_popup_failed_title">Camera couldn\'t open</string>
+    <string name="camera_motor_popup_failed_message">Make sure nothing is blocking the camera, then try again.</string>
+    <string name="camera_motor_retract_failed_title">Camera couldn\'t close</string>
+    <string name="camera_motor_retract_failed_message">Make sure nothing is blocking the camera, then try again.</string>
+    <string name="camera_motor_too_frequent">Don\'t open and close the camera too frequently</string>
+    <string name="camera_motor_fall_retracted_title">Fall detected</string>
+    <string name="camera_motor_fall_retracted_message">The camera was retracted to protect it from a fall.</string>
+    <string name="camera_motor_forced_retraction_title">Camera retracted</string>
+    <string name="camera_motor_forced_retraction_message">The camera was pushed back in. Avoid forcing the camera to prevent damage.</string>
+    <string name="camera_motor_calibration_needed_title">Camera calibration needed</string>
+    <string name="camera_motor_calibration_needed_message">The camera motor needs to be calibrated to work properly. Make sure nothing is blocking the camera before continuing.</string>
+    <string name="camera_motor_calibrating_title">Calibrating camera</string>
+    <string name="camera_motor_calibrating_message">Please don\'t touch or block the camera\u2026</string>
+    <string name="camera_motor_calibration_success">Camera calibrated successfully</string>
+    <string name="camera_motor_calibration_failed_title">Calibration failed</string>
+    <string name="camera_motor_calibration_failed_message">Unable to calibrate the camera motor. Make sure nothing is blocking the camera and try again.</string>
+    <string name="camera_motor_calibration_illegal_state_message">Unable to calibrate right now. Close any apps using the camera and try again.</string>
+    <string name="camera_motor_calibration_unsupported">Camera motor calibration is not supported</string>
 </resources>
