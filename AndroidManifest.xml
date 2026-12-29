@@ -277,6 +277,17 @@
                 android:resource="@string/summary_empty" />
         </activity-alias>
 
+        <activity
+            android:name=".input.ExtraButtonSetupActivity"
+            android:exported="true"
+            android:label="@string/extra_button_settings_title"
+            android:theme="@style/ExtraButtonSetupTheme">
+            <intent-filter>
+                <action android:name="org.lineageos.lineageparts.EXTRA_BUTTON_SETUP" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
         <!-- Touchscreen gesture settings (Gestures category) -->
         <activity-alias
             android:name=".gestures.TouchscreenGestureSettings"

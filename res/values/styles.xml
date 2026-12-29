@@ -36,6 +36,11 @@
         <item name="windowNoTitle">true</item>
     </style>
 
+    <style name="ExtraButtonSetupTheme" parent="@style/SudThemeGlifExpressive.DayNight">
+        <item name="sucUsePartnerResource">true</item>
+        <item name="sudUsePartnerHeavyTheme">true</item>
+    </style>
+
     <style name="ButtonStyle" parent="ThemeOverlay.Material3.Button">
         <item name="android:background">?android:attr/selectableItemBackgroundBorderless</item>
         <item name="android:textColor">?android:attr/textColorPrimary</item>

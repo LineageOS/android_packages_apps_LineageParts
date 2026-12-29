@@ -270,6 +270,25 @@
     <string name="home_answer_call_summary">Answer incoming calls by pressing the home button</string>
     <string name="extras_title">Extras</string>
     <string name="additional_buttons_title">Additional buttons</string>
+
+    <!-- Extra buttons -->
+    <string name="extra_button_settings_title">Extra buttons</string>
+    <string name="extra_button_default_name">Button <xliff:g id="number" example="1">%1$d</xliff:g></string>
+    <string name="extra_button_press_title">Press</string>
+    <string name="extra_button_hold_title">Press and hold</string>
+    <string name="extra_button_action_none">Do nothing</string>
+    <string name="extra_button_action_assistant">Open the assistant</string>
+    <string name="extra_button_action_screenshot">Take a screenshot</string>
+    <string name="extra_button_action_home">Go home</string>
+    <string name="extra_button_action_back">Go back</string>
+    <string name="extra_button_action_recents">Show recent apps</string>
+    <string name="extra_button_action_page_up">Page up</string>
+    <string name="extra_button_action_page_down">Page down</string>
+    <string name="extra_button_action_play_pause">Play or pause media</string>
+    <string name="extra_button_action_open_app">Open <xliff:g id="app" example="Calculator">%1$s</xliff:g></string>
+    <string name="extra_button_setup_title">Set up extra buttons</string>
+    <string name="extra_button_setup_summary">Choose what the extra buttons on this device do. They start working when setup is done. You can change this later in the button settings.</string>
+    <string name="extra_button_setup_next">Next</string>
     <string name="click_partial_screenshot_title">Click to partial screenshot</string>
     <string name="click_partial_screenshot_summary">Short click Volume Down and Power to take partial screenshot</string>
 

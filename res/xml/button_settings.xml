@@ -315,6 +315,11 @@
         android:key="extras_category"
         android:title="@string/extras_title" >
 
+        <Preference
+            android:key="extra_buttons"
+            android:title="@string/extra_button_settings_title"
+            android:fragment="org.lineageos.lineageparts.input.ExtraButtonSettings" />
+
         <lineageos.preference.RemotePreference
             android:key="additional_buttons"
             android:title="@string/additional_buttons_title"

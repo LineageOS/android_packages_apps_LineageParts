@@ -97,6 +97,7 @@ public class ButtonSettings extends SettingsPreferenceFragment
             "click_partial_screenshot";
     private static final String KEY_SWAP_CAPACITIVE_KEYS = "swap_capacitive_keys";
     private static final String KEY_ENABLE_TASKBAR = "enable_taskbar";
+    private static final String KEY_EXTRA_BUTTONS = "extra_buttons";
 
     private static final String CATEGORY_POWER = "power_key";
     private static final String CATEGORY_HOME = "home_key";
@@ -406,6 +407,10 @@ public class ButtonSettings extends SettingsPreferenceFragment
         }
         if (!hasVolumeKeys || volumeCategory.getPreferenceCount() == 0) {
             prefScreen.removePreference(volumeCategory);
+        }
+
+        if (ExtraButton.getAll(requireActivity()).isEmpty()) {
+            extrasCategory.removePreference(findPreference(KEY_EXTRA_BUTTONS));
         }
 
         // Only show the navigation bar category on devices that have a navigation bar
