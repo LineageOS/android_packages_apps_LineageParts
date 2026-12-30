@@ -1,0 +1,21 @@
+{
+  "comments": [
+    {
+      "unresolved": true,
+      "key": {
+        "uuid": "32d29ce8_73cc67ee",
+        "filename": "src/org/lineageos/lineageparts/gestures/TouchscreenGestureSettings.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 25732
+      },
+      "writtenOn": "2026-12-30T12:59:39Z",
+      "side": 1,
+      "message": "Asking because I have no idea: Should org.lineageos.internal be accessed outside lineage-sdk?",
+      "revId": "752000d877505df7227158a3304b9e431b93f671",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    }
+  ]
+}
