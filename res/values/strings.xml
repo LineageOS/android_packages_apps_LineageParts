@@ -692,6 +692,12 @@
     <string name="touchscreen_gesture_action_volume_up">Raise media volume</string>
     <string name="touchscreen_gesture_action_ambient_display">Show ambient display</string>
 
+    <!-- Gestures: Three-finger screenshot -->
+    <string name="three_finger_screenshot_title">Swipe to screenshot</string>
+    <string name="three_finger_screenshot_summary">Swipe down with three fingers to take a screenshot</string>
+    <string name="three_finger_screenshot_switch_title">Use swipe to screenshot</string>
+    <string name="three_finger_screenshot_footer">Swipe down anywhere on the screen with three fingers to take a screenshot.</string>
+
     <!-- Egg: Title for the easter egg activity -->
     <string name="egg_title" translatable="false">LineageOS Easter Egg</string>
 
