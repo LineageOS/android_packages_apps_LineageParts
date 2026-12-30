@@ -19,6 +19,7 @@ import androidx.preference.PreferenceManager;
 import lineageos.hardware.LineageHardwareManager;
 import lineageos.hardware.TouchscreenGesture;
 
+import org.lineageos.internal.util.GestureActionExecutor;
 import org.lineageos.lineageparts.R;
 import org.lineageos.lineageparts.SettingsPreferenceFragment;
 import org.lineageos.lineageparts.search.BaseSearchIndexProvider;
@@ -107,29 +108,29 @@ public class TouchscreenGestureSettings extends SettingsPreferenceFragment
 
         private int getIconDrawableResourceForAction(final int action) {
             switch (action) {
-                case TouchscreenGestureConstants.ACTION_CAMERA:
+                case GestureActionExecutor.ACTION_CAMERA:
                     return R.drawable.ic_gesture_action_camera;
-                case TouchscreenGestureConstants.ACTION_FLASHLIGHT:
+                case GestureActionExecutor.ACTION_FLASHLIGHT:
                     return R.drawable.ic_gesture_action_flashlight;
-                case TouchscreenGestureConstants.ACTION_BROWSER:
+                case GestureActionExecutor.ACTION_BROWSER:
                     return R.drawable.ic_gesture_action_browser;
-                case TouchscreenGestureConstants.ACTION_DIALER:
+                case GestureActionExecutor.ACTION_DIALER:
                     return R.drawable.ic_gesture_action_dialer;
-                case TouchscreenGestureConstants.ACTION_EMAIL:
+                case GestureActionExecutor.ACTION_EMAIL:
                     return R.drawable.ic_gesture_action_email;
-                case TouchscreenGestureConstants.ACTION_MESSAGES:
+                case GestureActionExecutor.ACTION_MESSAGES:
                     return R.drawable.ic_gesture_action_messages;
-                case TouchscreenGestureConstants.ACTION_PLAY_PAUSE_MUSIC:
+                case GestureActionExecutor.ACTION_PLAY_PAUSE_MUSIC:
                     return R.drawable.ic_gesture_action_play_pause;
-                case TouchscreenGestureConstants.ACTION_PREVIOUS_TRACK:
+                case GestureActionExecutor.ACTION_PREVIOUS_TRACK:
                     return R.drawable.ic_gesture_action_previous_track;
-                case TouchscreenGestureConstants.ACTION_NEXT_TRACK:
+                case GestureActionExecutor.ACTION_NEXT_TRACK:
                     return R.drawable.ic_gesture_action_next_track;
-                case TouchscreenGestureConstants.ACTION_VOLUME_DOWN:
+                case GestureActionExecutor.ACTION_VOLUME_DOWN:
                     return R.drawable.ic_gesture_action_volume_down;
-                case TouchscreenGestureConstants.ACTION_VOLUME_UP:
+                case GestureActionExecutor.ACTION_VOLUME_UP:
                     return R.drawable.ic_gesture_action_volume_up;
-                case TouchscreenGestureConstants.ACTION_AMBIENT_DISPLAY:
+                case GestureActionExecutor.ACTION_AMBIENT_DISPLAY:
                     return R.drawable.ic_gesture_action_ambient_display;
                 default:
                     // No gesture action

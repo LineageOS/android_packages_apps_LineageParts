@@ -24,6 +24,11 @@
    public <init>(android.content.Context);
 }
 
+# KeyHandler runs in system_server, where this class is loaded from org.lineageos.platform
+-keep class org.lineageos.internal.util.GestureActionExecutor {
+    public *;
+}
+
 # Keep click responders
 -keepclassmembers class com.android.settings.inputmethod.UserDictionaryAddWordActivity {
   *** onClick*(...);
