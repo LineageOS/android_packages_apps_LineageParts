@@ -692,6 +692,15 @@
     <string name="touchscreen_gesture_action_volume_up">Raise media volume</string>
     <string name="touchscreen_gesture_action_ambient_display">Show ambient display</string>
 
+    <!-- Gestures: Back tap -->
+    <string name="back_tap_settings_title">Back tap</string>
+    <string name="back_tap_settings_summary">Tap the back of the device for quick actions</string>
+    <string name="back_tap_double_action_title">Double tap</string>
+    <string name="back_tap_triple_action_title">Triple tap</string>
+    <string name="back_tap_footer">When the screen is off, taps are ignored if the proximity sensor is covered, for example in a pocket. Screenshots can only be taken while the screen is on.</string>
+    <string name="back_tap_action_screenshot">Take a screenshot</string>
+    <string name="back_tap_action_assistant">Open the assistant</string>
+
     <!-- Egg: Title for the easter egg activity -->
     <string name="egg_title" translatable="false">LineageOS Easter Egg</string>
 
