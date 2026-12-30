@@ -1,0 +1,34 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:key="sensor_gesture_settings"
+    android:title="@string/sensor_gesture_settings_title">
+
+    <lineageos.preference.LineageSystemSettingListPreference
+        android:key="back_tap_double_action"
+        android:title="@string/back_tap_double_action_title"
+        android:summary="%s"
+        android:dialogTitle="@string/touchscreen_gesture_action_dialog_title"
+        android:entries="@array/sensor_gesture_action_entries"
+        android:entryValues="@array/sensor_gesture_action_values"
+        android:defaultValue="0" />
+
+    <lineageos.preference.LineageSystemSettingListPreference
+        android:key="back_tap_triple_action"
+        android:title="@string/back_tap_triple_action_title"
+        android:summary="%s"
+        android:dialogTitle="@string/touchscreen_gesture_action_dialog_title"
+        android:entries="@array/sensor_gesture_action_entries"
+        android:entryValues="@array/sensor_gesture_action_values"
+        android:defaultValue="0" />
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="sensor_gesture_footer"
+        android:title="@string/sensor_gesture_footer"
+        android:selectable="false" />
+
+</PreferenceScreen>
