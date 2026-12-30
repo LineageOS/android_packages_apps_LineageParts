@@ -96,6 +96,12 @@
           android:fragment="org.lineageos.lineageparts.gestures.TouchscreenGestureSettings"
           lineage:xmlRes="@xml/touchscreen_gesture_settings" />
 
+    <part android:key="three_finger_screenshot_settings"
+          android:title="@string/three_finger_screenshot_title"
+          android:summary="@string/three_finger_screenshot_summary"
+          android:fragment="org.lineageos.lineageparts.gestures.ThreeFingerScreenshotSettings"
+          lineage:xmlRes="@xml/three_finger_screenshot_settings" />
+
     <part android:key="trust_interface"
           android:title="@string/trust_title"
           android:fragment="org.lineageos.lineageparts.trust.TrustPreferences"
