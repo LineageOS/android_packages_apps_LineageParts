@@ -277,6 +277,17 @@
                 android:resource="@string/summary_empty" />
         </activity-alias>
 
+        <activity
+            android:name=".input.CustomKeySetupActivity"
+            android:exported="true"
+            android:label="@string/custom_key_setup_title"
+            android:theme="@style/CustomKeySetupTheme">
+            <intent-filter>
+                <action android:name="org.lineageos.lineageparts.CUSTOM_KEY_SETUP" />
+                <category android:name="android.intent.category.DEFAULT" />
+            </intent-filter>
+        </activity>
+
         <!-- Touchscreen gesture settings (Gestures category) -->
         <activity-alias
             android:name=".gestures.TouchscreenGestureSettings"
