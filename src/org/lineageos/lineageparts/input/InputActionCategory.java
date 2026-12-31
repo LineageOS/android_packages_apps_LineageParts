@@ -20,6 +20,8 @@ import java.util.List;
  */
 enum InputActionCategory {
 
+    GENERAL(0,
+            new Entry(InputAction.SAME_AS_PRESS, R.string.input_action_same_as_press)),
     APPS(R.string.input_action_category_apps,
             new Entry(InputActionCategory.OPEN_APP, R.string.input_action_choose_app),
             new Entry(InputAction.CAMERA, R.string.input_action_camera),
