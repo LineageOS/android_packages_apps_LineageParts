@@ -17,6 +17,7 @@ import androidx.preference.PreferenceManager;
 
 import org.lineageos.lineageparts.accessories.AccessoryTileService;
 import org.lineageos.lineageparts.contributors.ContributorsCloudFragment;
+import org.lineageos.lineageparts.gestures.SensorGestureSettings;
 import org.lineageos.lineageparts.gestures.TouchscreenGestureSettings;
 import org.lineageos.lineageparts.input.ButtonSettings;
 import org.lineageos.lineageparts.livedisplay.LiveDisplaySettings;
@@ -35,6 +36,7 @@ public class BootReceiver extends BroadcastReceiver {
         AccessoryTileService.updateTilesAvailability(ctx);
         LiveDisplaySettings.restoreLiveDisplay(ctx);
         TouchscreenGestureSettings.restoreTouchscreenGestures(ctx);
+        SensorGestureSettings.restoreSensorGestures(ctx);
 
         if (!ctx.getSystemService(UserManager.class).isPrimaryUser()) {
             Log.d(TAG, "Not running as the primary user, skipping tunable restoration.");

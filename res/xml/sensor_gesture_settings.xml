@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<PreferenceScreen
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:key="sensor_gesture_settings"
+    android:title="@string/sensor_gesture_settings_title">
+
+    <com.android.settingslib.widget.FooterPreference
+        android:key="sensor_gesture_footer"
+        android:title="@string/sensor_gesture_footer"
+        android:selectable="false" />
+
+</PreferenceScreen>
