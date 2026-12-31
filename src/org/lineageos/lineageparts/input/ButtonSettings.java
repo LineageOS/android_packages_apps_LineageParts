@@ -408,6 +408,10 @@ public class ButtonSettings extends SettingsPreferenceFragment
             prefScreen.removePreference(volumeCategory);
         }
 
+        CustomKeyPreferences.addTo(prefScreen);
+        // Keep this below the keys
+        extrasCategory.setOrder(Preference.DEFAULT_ORDER - 1);
+
         // Only show the navigation bar category on devices that have a navigation bar
         // or support disabling the hardware keys
         if (!hasNavigationBar() && !isKeyDisablerSupported(getActivity())) {
@@ -532,6 +536,8 @@ public class ButtonSettings extends SettingsPreferenceFragment
     @Override
     public void onResume() {
         super.onResume();
+
+        InputActionPreference.refreshAll(getPreferenceScreen());
 
         // Power button ends calls.
         if (mPowerEndCall != null) {
