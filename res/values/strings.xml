@@ -678,6 +678,13 @@
     <string name="touchscreen_gesture_long_press_stylus_title">Long press with the stylus</string>
 
 
+    <!-- Gestures: Sensor gestures -->
+    <string name="sensor_gesture_settings_title">Sensor gestures</string>
+    <string name="sensor_gesture_settings_summary">Perform gestures with the device for quick actions</string>
+    <string name="sensor_gesture_back_double_tap_title">Double tap on the back</string>
+    <string name="sensor_gesture_back_triple_tap_title">Triple tap on the back</string>
+    <string name="sensor_gesture_footer">When the screen is off, gestures are ignored if the proximity sensor is covered, for example in a pocket. Some actions only work while the screen is on or the device is unlocked.</string>
+
     <!-- Actions of keys and gestures -->
     <string name="input_action_use_gesture">Use gesture</string>
     <string name="input_action_use_shortcut">Use shortcut</string>
