@@ -242,7 +242,7 @@
     <string name="hardware_keys_action_last_app">Last app</string>
     <string name="hardware_keys_action_split_screen">Split screen</string>
     <string name="hardware_keys_action_kill_app">Kill foreground app</string>
-    <string name="hardware_keys_action_play_pause_music" translatable="false">@string/touchscreen_gesture_action_play_pause_music</string>
+    <string name="hardware_keys_action_play_pause_music" translatable="false">@string/input_action_play_pause</string>
     <string name="hardware_keys_action_screenshot" translatable="false">@string/power_menu_screenshot_title</string>
     <string name="hardware_keys_action_partial_screenshot">Partial screenshot</string>
     <string name="hardware_keys_action_cycle_ringer_mode">Cycle ringer mode</string>
@@ -677,20 +677,35 @@
     <string name="touchscreen_gesture_swipe_right_stylus_title">Swipe right with the stylus</string>
     <string name="touchscreen_gesture_long_press_stylus_title">Long press with the stylus</string>
 
-    <string name="touchscreen_gesture_action_dialog_title">Gesture action</string>
-    <string name="touchscreen_gesture_action_do_nothing">Do nothing</string>
-    <string name="touchscreen_gesture_action_flashlight">Toggle the flashlight</string>
-    <string name="touchscreen_gesture_action_camera">Open the camera</string>
-    <string name="touchscreen_gesture_action_browser">Open the browser</string>
-    <string name="touchscreen_gesture_action_dialer">Open the dialer</string>
-    <string name="touchscreen_gesture_action_email">View your emails</string>
-    <string name="touchscreen_gesture_action_messages">View your messages</string>
-    <string name="touchscreen_gesture_action_play_pause_music">Play/pause music playback</string>
-    <string name="touchscreen_gesture_action_previous_track">Navigate to the previous music track</string>
-    <string name="touchscreen_gesture_action_next_track">Skip to the next music track</string>
-    <string name="touchscreen_gesture_action_volume_down">Lower media volume</string>
-    <string name="touchscreen_gesture_action_volume_up">Raise media volume</string>
-    <string name="touchscreen_gesture_action_ambient_display">Show ambient display</string>
+
+    <!-- Actions of keys and gestures -->
+    <string name="input_action_use_gesture">Use gesture</string>
+    <string name="input_action_use_shortcut">Use shortcut</string>
+    <string name="input_action_category_apps">Apps</string>
+    <string name="input_action_category_device">Device</string>
+    <string name="input_action_category_media">Media</string>
+    <string name="input_action_category_navigation">Navigation</string>
+    <string name="input_action_torch">Flashlight</string>
+    <string name="input_action_camera">Camera</string>
+    <string name="input_action_assistant">Assistant</string>
+    <string name="input_action_browser">Browser</string>
+    <string name="input_action_dialer">Phone</string>
+    <string name="input_action_email">Email</string>
+    <string name="input_action_messages">Messages</string>
+    <string name="input_action_ambient_display">Ambient display</string>
+    <string name="input_action_play_pause">Play/pause</string>
+    <string name="input_action_previous_track">Previous track</string>
+    <string name="input_action_next_track">Next track</string>
+    <string name="input_action_volume_down">Volume down</string>
+    <string name="input_action_volume_up">Volume up</string>
+    <string name="input_action_recents">Recent apps</string>
+    <string name="input_action_home">Go home</string>
+    <string name="input_action_back">Go back</string>
+    <string name="input_action_page_up">Page up</string>
+    <string name="input_action_page_down">Page down</string>
+    <string name="input_action_choose_app">Open an app</string>
+    <string name="input_action_app_not_installed">App not installed</string>
+    <string name="input_action_unknown">Unknown</string>
 
     <!-- Egg: Title for the easter egg activity -->
     <string name="egg_title" translatable="false">LineageOS Easter Egg</string>

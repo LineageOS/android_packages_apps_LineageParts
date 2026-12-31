@@ -8,19 +8,19 @@ package org.lineageos.lineageparts.gestures;
 
 import android.content.Context;
 import android.content.Intent;
-import android.content.SharedPreferences;
 import android.os.Bundle;
 import android.os.UserHandle;
 import android.util.ArraySet;
 
-import androidx.preference.ListPreference;
-import androidx.preference.PreferenceManager;
-
 import lineageos.hardware.LineageHardwareManager;
 import lineageos.hardware.TouchscreenGesture;
 
+import org.lineageos.internal.input.InputAction;
+import org.lineageos.internal.input.InputTrigger;
 import org.lineageos.lineageparts.R;
 import org.lineageos.lineageparts.SettingsPreferenceFragment;
+import org.lineageos.lineageparts.input.InputActionPreference;
+import org.lineageos.lineageparts.input.InputActionSettings;
 import org.lineageos.lineageparts.search.BaseSearchIndexProvider;
 import org.lineageos.lineageparts.search.Searchable;
 import org.lineageos.lineageparts.utils.GenericUtils;
@@ -38,8 +38,6 @@ public class TouchscreenGestureSettings extends SettingsPreferenceFragment
             "touchscreen_gesture_haptic_feedback";
     private static final String TOUCHSCREEN_GESTURE_TITLE = KEY_TOUCHSCREEN_GESTURE + "_%s_title";
 
-    private TouchscreenGesture[] mTouchscreenGestures;
-
     @Override
     public void onCreate(final Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -52,89 +50,104 @@ public class TouchscreenGestureSettings extends SettingsPreferenceFragment
     }
 
     private void initTouchscreenGestures() {
-        final LineageHardwareManager manager = LineageHardwareManager.getInstance(getContext());
-        mTouchscreenGestures = manager.getTouchscreenGestures();
-        final int[] actions = getDefaultGestureActions(requireContext(), mTouchscreenGestures);
-        for (final TouchscreenGesture gesture : mTouchscreenGestures) {
-            getPreferenceScreen().addPreference(new TouchscreenGesturePreference(
-                    getContext(), gesture, actions[gesture.id]));
+        final Context context = requireContext();
+        for (final TouchscreenGesture gesture :
+                LineageHardwareManager.getInstance(context).getTouchscreenGestures()) {
+            getPreferenceScreen().addPreference(new GesturePreference(context, gesture));
         }
     }
 
-    private class TouchscreenGesturePreference extends ListPreference {
-        private final Context mContext;
-        private final TouchscreenGesture mGesture;
+    @Override
+    public void onResume() {
+        super.onResume();
+        InputActionPreference.refreshAll(getPreferenceScreen());
+    }
 
-        public TouchscreenGesturePreference(final Context context,
-                                            final TouchscreenGesture gesture,
-                                            final int defaultAction) {
+    private static class GesturePreference extends InputActionPreference {
+
+        GesturePreference(final Context context, final TouchscreenGesture gesture) {
             super(context);
-            mContext = context;
-            mGesture = gesture;
-
-            setKey(buildPreferenceKey(gesture));
-            setEntries(R.array.touchscreen_gesture_action_entries);
-            setEntryValues(R.array.touchscreen_gesture_action_values);
-            setDefaultValue(String.valueOf(defaultAction));
-            setIcon(getIconDrawableResourceForAction(defaultAction));
-
-            setSummaryProvider(ListPreference.SimpleSummaryProvider.getInstance());
-            setDialogTitle(R.string.touchscreen_gesture_action_dialog_title);
             setTitle(ResourceUtils.getLocalizedString(
                     context.getResources(), gesture.name, TOUCHSCREEN_GESTURE_TITLE));
+            setTrigger(new TouchscreenGestureTrigger(context, gesture), ActionSettings.class);
         }
 
         @Override
-        public boolean callChangeListener(final Object newValue) {
-            final int action = Integer.parseInt(String.valueOf(newValue));
-            final LineageHardwareManager manager = LineageHardwareManager.getInstance(mContext);
-            if (!manager.setTouchscreenGestureEnabled(mGesture, action > 0)) {
-                return false;
+        protected void refresh() {
+            super.refresh();
+            setIcon(getIconForAction(getAction()));
+        }
+    }
+
+    public static class ActionSettings extends InputActionSettings {
+
+        private TouchscreenGesture mGesture;
+
+        @Override
+        protected InputTrigger findTrigger(final Context context, final String setting) {
+            for (final TouchscreenGesture gesture :
+                    LineageHardwareManager.getInstance(context).getTouchscreenGestures()) {
+                final InputTrigger trigger = new TouchscreenGestureTrigger(context, gesture);
+                if (trigger.getSetting().equals(setting)) {
+                    mGesture = gesture;
+                    return trigger;
+                }
             }
-            return super.callChangeListener(newValue);
+            return null;
         }
 
         @Override
-        protected boolean persistString(String value) {
-            if (!super.persistString(value)) {
+        protected int getSwitchTitle() {
+            return R.string.input_action_use_gesture;
+        }
+
+        @Override
+        protected boolean isSuitable(final String action) {
+            // The gestures only work while the screen is off
+            return InputAction.isAllowed(action, false /*screenOn*/, true /*keyguardOn*/);
+        }
+
+        @Override
+        protected boolean saveAction(final InputTrigger trigger, final String action) {
+            final LineageHardwareManager manager =
+                    LineageHardwareManager.getInstance(requireContext());
+            if (!manager.setTouchscreenGestureEnabled(mGesture, !InputAction.NONE.equals(action))
+                    || !super.saveAction(trigger, action)) {
                 return false;
             }
-            final int action = Integer.parseInt(String.valueOf(value));
-            setIcon(getIconDrawableResourceForAction(action));
-            sendUpdateBroadcast(mContext, mTouchscreenGestures);
+            sendUpdateBroadcast(requireContext(), manager.getTouchscreenGestures());
             return true;
         }
+    }
 
-        private int getIconDrawableResourceForAction(final int action) {
-            switch (action) {
-                case TouchscreenGestureConstants.ACTION_CAMERA:
-                    return R.drawable.ic_gesture_action_camera;
-                case TouchscreenGestureConstants.ACTION_FLASHLIGHT:
-                    return R.drawable.ic_gesture_action_flashlight;
-                case TouchscreenGestureConstants.ACTION_BROWSER:
-                    return R.drawable.ic_gesture_action_browser;
-                case TouchscreenGestureConstants.ACTION_DIALER:
-                    return R.drawable.ic_gesture_action_dialer;
-                case TouchscreenGestureConstants.ACTION_EMAIL:
-                    return R.drawable.ic_gesture_action_email;
-                case TouchscreenGestureConstants.ACTION_MESSAGES:
-                    return R.drawable.ic_gesture_action_messages;
-                case TouchscreenGestureConstants.ACTION_PLAY_PAUSE_MUSIC:
-                    return R.drawable.ic_gesture_action_play_pause;
-                case TouchscreenGestureConstants.ACTION_PREVIOUS_TRACK:
-                    return R.drawable.ic_gesture_action_previous_track;
-                case TouchscreenGestureConstants.ACTION_NEXT_TRACK:
-                    return R.drawable.ic_gesture_action_next_track;
-                case TouchscreenGestureConstants.ACTION_VOLUME_DOWN:
-                    return R.drawable.ic_gesture_action_volume_down;
-                case TouchscreenGestureConstants.ACTION_VOLUME_UP:
-                    return R.drawable.ic_gesture_action_volume_up;
-                case TouchscreenGestureConstants.ACTION_AMBIENT_DISPLAY:
-                    return R.drawable.ic_gesture_action_ambient_display;
-                default:
-                    // No gesture action
-                    return R.drawable.ic_gesture_action_none;
-            }
+    private static int getIconForAction(final String action) {
+        switch (action) {
+            case InputAction.CAMERA:
+                return R.drawable.ic_gesture_action_camera;
+            case InputAction.TORCH:
+                return R.drawable.ic_gesture_action_flashlight;
+            case InputAction.BROWSER:
+                return R.drawable.ic_gesture_action_browser;
+            case InputAction.DIALER:
+                return R.drawable.ic_gesture_action_dialer;
+            case InputAction.EMAIL:
+                return R.drawable.ic_gesture_action_email;
+            case InputAction.MESSAGES:
+                return R.drawable.ic_gesture_action_messages;
+            case InputAction.PLAY_PAUSE:
+                return R.drawable.ic_gesture_action_play_pause;
+            case InputAction.PREVIOUS_TRACK:
+                return R.drawable.ic_gesture_action_previous_track;
+            case InputAction.NEXT_TRACK:
+                return R.drawable.ic_gesture_action_next_track;
+            case InputAction.VOLUME_DOWN:
+                return R.drawable.ic_gesture_action_volume_down;
+            case InputAction.VOLUME_UP:
+                return R.drawable.ic_gesture_action_volume_up;
+            case InputAction.AMBIENT_DISPLAY:
+                return R.drawable.ic_gesture_action_ambient_display;
+            default:
+                return R.drawable.ic_gesture_action_none;
         }
     }
 
@@ -150,9 +163,9 @@ public class TouchscreenGestureSettings extends SettingsPreferenceFragment
 
         final LineageHardwareManager manager = LineageHardwareManager.getInstance(context);
         final TouchscreenGesture[] gestures = manager.getTouchscreenGestures();
-        final int[] actionList = buildActionList(context, gestures);
         for (final TouchscreenGesture gesture : gestures) {
-            manager.setTouchscreenGestureEnabled(gesture, actionList[gesture.id] > 0);
+            manager.setTouchscreenGestureEnabled(gesture, !InputAction.NONE.equals(
+                    new TouchscreenGestureTrigger(context, gesture).getAction(context)));
         }
 
         sendUpdateBroadcast(context, gestures);
@@ -163,43 +176,15 @@ public class TouchscreenGestureSettings extends SettingsPreferenceFragment
         return manager.isSupported(LineageHardwareManager.FEATURE_TOUCHSCREEN_GESTURES);
     }
 
-    private static int[] getDefaultGestureActions(final Context context,
-            final TouchscreenGesture[] gestures) {
-        final int[] defaultActions = context.getResources().getIntArray(
-                R.array.config_defaultTouchscreenGestureActions);
-        if (defaultActions.length >= gestures.length) {
-            return defaultActions;
-        }
-
-        final int[] filledDefaultActions = new int[gestures.length];
-        System.arraycopy(defaultActions, 0, filledDefaultActions, 0, defaultActions.length);
-        return filledDefaultActions;
-    }
-
-    private static int[] buildActionList(final Context context,
-            final TouchscreenGesture[] gestures) {
-        final int[] result = new int[gestures.length];
-        final int[] defaultActions = getDefaultGestureActions(context, gestures);
-        final SharedPreferences prefs = PreferenceManager.getDefaultSharedPreferences(context);
-        for (final TouchscreenGesture gesture : gestures) {
-            final String key = buildPreferenceKey(gesture);
-            final String defaultValue = String.valueOf(defaultActions[gesture.id]);
-            result[gesture.id] = Integer.parseInt(prefs.getString(key, defaultValue));
-        }
-        return result;
-    }
-
-    private static String buildPreferenceKey(final TouchscreenGesture gesture) {
-        return "touchscreen_gesture_" + gesture.id;
-    }
-
     private static void sendUpdateBroadcast(final Context context,
             final TouchscreenGesture[] gestures) {
         final Intent intent = new Intent(TouchscreenGestureConstants.UPDATE_PREFS_ACTION);
         final int[] keycodes = new int[gestures.length];
-        final int[] actions = buildActionList(context, gestures);
+        final String[] actions = new String[gestures.length];
         for (final TouchscreenGesture gesture : gestures) {
             keycodes[gesture.id] = gesture.keycode;
+            actions[gesture.id] =
+                    new TouchscreenGestureTrigger(context, gesture).getAction(context);
         }
         intent.putExtra(TouchscreenGestureConstants.UPDATE_EXTRA_KEYCODE_MAPPING, keycodes);
         intent.putExtra(TouchscreenGestureConstants.UPDATE_EXTRA_ACTION_MAPPING, actions);
