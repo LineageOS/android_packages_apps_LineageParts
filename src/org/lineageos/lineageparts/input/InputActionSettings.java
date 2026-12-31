@@ -15,6 +15,7 @@ import androidx.activity.result.ActivityResultLauncher;
 import androidx.activity.result.contract.ActivityResultContracts;
 import androidx.annotation.StringRes;
 import androidx.preference.PreferenceCategory;
+import androidx.preference.PreferenceGroup;
 import androidx.preference.PreferenceScreen;
 
 import com.android.settingslib.widget.MainSwitchPreference;
@@ -116,9 +117,12 @@ public abstract class InputActionSettings extends SettingsPreferenceFragment
                 continue;
             }
 
-            final PreferenceCategory group = new PreferenceCategory(screen.getContext());
-            group.setTitle(category.titleResId);
-            screen.addPreference(group);
+            PreferenceGroup group = screen;
+            if (category.titleResId != 0) {
+                group = new PreferenceCategory(screen.getContext());
+                group.setTitle(category.titleResId);
+                screen.addPreference(group);
+            }
             for (InputActionCategory.Entry entry : entries) {
                 final SelectorWithWidgetPreference preference =
                         new SelectorWithWidgetPreference(screen.getContext());
@@ -136,6 +140,9 @@ public abstract class InputActionSettings extends SettingsPreferenceFragment
     private boolean isOffered(String action, String selectedAction) {
         if (action.equals(selectedAction)) {
             return true;
+        }
+        if (InputAction.SAME_AS_PRESS.equals(action)) {
+            return action.equals(mTrigger.getDefaultAction());
         }
         return !REPLACED_ACTIONS.contains(action) && isSuitable(action);
     }
