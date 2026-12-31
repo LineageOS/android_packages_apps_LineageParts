@@ -76,6 +76,13 @@ public class SensorGestureSettings extends SettingsPreferenceFragment implements
         protected boolean isSuitable(final String action) {
             return !UNSUITABLE_ACTIONS.contains(action);
         }
+
+        @Override
+        protected int getIllustration(final InputTrigger trigger) {
+            final String name = ((SensorGestureTrigger) trigger).getName();
+            return getResources().getIdentifier("lottie_sensor_gesture_" + name, "raw",
+                    requireContext().getPackageName());
+        }
     }
 
     public static void restoreSensorGestures(final Context context) {
