@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+     SPDX-FileCopyrightText: The LineageOS Project
+     SPDX-License-Identifier: Apache-2.0
+-->
+<com.google.android.setupdesign.GlifLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/setup_wizard_layout"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    app:sucHeaderText="@string/custom_key_setup_title"
+    app:sudDescriptionText="@string/custom_key_setup_summary">
+
+    <FrameLayout
+        android:id="@+id/custom_key_settings"
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content" />
+</com.google.android.setupdesign.GlifLayout>
