@@ -10,6 +10,9 @@ import android.os.Bundle;
 import android.util.ArraySet;
 import android.util.Log;
 
+import androidx.annotation.RawRes;
+import androidx.annotation.StringRes;
+
 import org.lineageos.internal.input.InputAction;
 import org.lineageos.internal.input.InputTrigger;
 import org.lineageos.internal.input.SensorGestureTrigger;
@@ -33,9 +36,19 @@ public class SensorGestureSettings extends SettingsPreferenceFragment implements
     private static final String KEY_SENSOR_GESTURE_FOOTER = "sensor_gesture_footer";
 
     // By the names in config_sensorGestureNames
-    private static final Map<String, Integer> TITLES = Map.of(
-            "back_double_tap", R.string.sensor_gesture_back_double_tap_title,
-            "back_triple_tap", R.string.sensor_gesture_back_triple_tap_title);
+    private static final Map<String, GestureInfo> GESTURES = Map.of(
+            "back_double_tap", new GestureInfo(
+                    R.string.sensor_gesture_back_double_tap_title,
+                    R.raw.lottie_sensor_gesture_back_double_tap),
+            "back_triple_tap", new GestureInfo(
+                    R.string.sensor_gesture_back_triple_tap_title,
+                    R.raw.lottie_sensor_gesture_back_triple_tap));
+
+    /**
+     * @param illustration the animation that shows the gesture, or 0 if there is none
+     */
+    private record GestureInfo(@StringRes int title, @RawRes int illustration) {
+    }
 
     private static final Set<String> UNSUITABLE_ACTIONS = Set.of(
             InputAction.PAGE_UP,
@@ -50,7 +63,7 @@ public class SensorGestureSettings extends SettingsPreferenceFragment implements
         final Context context = requireContext();
         for (SensorGestureTrigger gesture : getGestures(context)) {
             final InputActionPreference preference = new InputActionPreference(context);
-            preference.setTitle(TITLES.get(gesture.getName()));
+            preference.setTitle(GESTURES.get(gesture.getName()).title());
             preference.setTrigger(gesture, ActionSettings.class);
             getPreferenceScreen().addPreference(preference);
         }
@@ -64,7 +77,7 @@ public class SensorGestureSettings extends SettingsPreferenceFragment implements
 
     private static List<SensorGestureTrigger> getGestures(final Context context) {
         return SensorGestureTrigger.getSupported(context).stream().filter(gesture -> {
-            if (!TITLES.containsKey(gesture.getName())) {
+            if (!GESTURES.containsKey(gesture.getName())) {
                 Log.e(TAG, "Unknown sensor gesture " + gesture.getName());
                 return false;
             }
@@ -82,6 +95,11 @@ public class SensorGestureSettings extends SettingsPreferenceFragment implements
                 }
             }
             return null;
+        }
+
+        @Override
+        protected int getIllustration(final InputTrigger trigger) {
+            return GESTURES.get(((SensorGestureTrigger) trigger).getName()).illustration();
         }
 
         @Override
