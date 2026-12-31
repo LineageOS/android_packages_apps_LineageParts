@@ -13,11 +13,13 @@ import android.os.Bundle;
 
 import androidx.activity.result.ActivityResultLauncher;
 import androidx.activity.result.contract.ActivityResultContracts;
+import androidx.annotation.RawRes;
 import androidx.annotation.StringRes;
 import androidx.preference.PreferenceCategory;
 import androidx.preference.PreferenceGroup;
 import androidx.preference.PreferenceScreen;
 
+import com.android.settingslib.widget.IllustrationPreference;
 import com.android.settingslib.widget.MainSwitchPreference;
 import com.android.settingslib.widget.SelectorWithWidgetPreference;
 
@@ -83,6 +85,14 @@ public abstract class InputActionSettings extends SettingsPreferenceFragment
         return R.string.input_action_use_shortcut;
     }
 
+    /**
+     * @return the animation that shows how to use the trigger, or 0 if there is none
+     */
+    @RawRes
+    protected int getIllustration(InputTrigger trigger) {
+        return 0;
+    }
+
     protected boolean saveAction(InputTrigger trigger, String action) {
         return trigger.setAction(requireContext(), action);
     }
@@ -99,6 +109,14 @@ public abstract class InputActionSettings extends SettingsPreferenceFragment
         if (mTrigger == null) {
             requireActivity().finish();
             return;
+        }
+
+        final int illustration = getIllustration(mTrigger);
+        if (illustration != 0) {
+            final IllustrationPreference preference =
+                    new IllustrationPreference(screen.getContext());
+            preference.setLottieAnimationResId(illustration);
+            screen.addPreference(preference);
         }
 
         mSwitch = new MainSwitchPreference(screen.getContext());
