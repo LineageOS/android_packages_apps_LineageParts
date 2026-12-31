@@ -16,6 +16,24 @@
       "message": "Asking because I have no idea: Should org.lineageos.internal be accessed outside lineage-sdk?",
       "revId": "752000d877505df7227158a3304b9e431b93f671",
       "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
+    },
+    {
+      "unresolved": false,
+      "key": {
+        "uuid": "5ab9bfe4_53c21148",
+        "filename": "src/org/lineageos/lineageparts/gestures/TouchscreenGestureSettings.java",
+        "patchSetId": 1
+      },
+      "lineNbr": 22,
+      "author": {
+        "id": 34519
+      },
+      "writtenOn": "2026-12-31T15:45:24Z",
+      "side": 1,
+      "message": "Should be fine imo. It\u0027s internal as in not public API for third-party apps, but platform apps can use it. Parts already does that for DeviceKeysConstants, PowerMenuConstants, LightsCapabilities etc.",
+      "parentUuid": "32d29ce8_73cc67ee",
+      "revId": "752000d877505df7227158a3304b9e431b93f671",
+      "serverId": "1ec6b3db-b2c1-4fa4-84a2-4c7efe89ba71"
     }
   ]
 }
