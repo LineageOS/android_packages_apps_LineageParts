@@ -96,6 +96,12 @@
           android:fragment="org.lineageos.lineageparts.gestures.TouchscreenGestureSettings"
           lineage:xmlRes="@xml/touchscreen_gesture_settings" />
 
+    <part android:key="sensor_gesture_settings"
+          android:title="@string/sensor_gesture_settings_title"
+          android:summary="@string/sensor_gesture_settings_summary"
+          android:fragment="org.lineageos.lineageparts.gestures.SensorGestureSettings"
+          lineage:xmlRes="@xml/sensor_gesture_settings" />
+
     <part android:key="trust_interface"
           android:title="@string/trust_title"
           android:fragment="org.lineageos.lineageparts.trust.TrustPreferences"
