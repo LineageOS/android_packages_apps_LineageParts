@@ -24,6 +24,11 @@
    public <init>(android.content.Context);
 }
 
+# The key handlers run in system_server, where these classes are loaded from org.lineageos.platform
+-keep class org.lineageos.internal.input.* {
+    public protected *;
+}
+
 # Keep click responders
 -keepclassmembers class com.android.settings.inputmethod.UserDictionaryAddWordActivity {
   *** onClick*(...);

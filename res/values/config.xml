@@ -11,7 +11,21 @@
 
     <!-- Default action ids for a device's touchscreen gestures
          The array should be sorted in the same order as the
-         touchscreen gestures advertised by the device's LineageHW impl. -->
+         touchscreen gestures advertised by the device's LineageHW impl.
+
+         0 - none
+         1 - flashlight
+         2 - camera
+         3 - browser
+         4 - dialer
+         5 - email
+         6 - messages
+         7 - play/pause
+         8 - previous track
+         9 - next track
+         10 - volume down
+         11 - volume up
+         12 - ambient display -->
     <integer-array name="config_defaultTouchscreenGestureActions" />
 
     <!-- The position of the volume rocker, as opposed to the natural
