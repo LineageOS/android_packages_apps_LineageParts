@@ -320,6 +320,7 @@
     <string name="profile_lockmode_policy_disabled_summary">Tùy chọn cấu hình này bị tắt bởi một chính sách quản trị thiết bị</string>
     <string name="profile_lockmode_insecure_summary">Không yêu cầu mã PIN hoặc mật khẩu</string>
     <string name="profile_lockmode_disabled_summary">Tắt màn hình khoá</string>
+    <string name="profile_lockmode_disable_warning">Việc tắt màn hình khóa sẽ cho phép bất kỳ ai có quyền truy cập vào thiết bị này có thể mở khóa và xem dữ liệu của bạn mà không cần nhập mã PIN, hình vẽ mở khóa hoặc mật khẩu.</string>
     <string name="profile_airplanemode_title">Chế độ máy bay</string>
     <string name="profile_brightness_title">Độ sáng màn hình</string>
     <string name="profile_brightness_override_summary">Đặt thành %1$d%%</string>

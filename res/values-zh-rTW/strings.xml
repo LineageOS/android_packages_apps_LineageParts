@@ -318,6 +318,7 @@
     <string name="profile_lockmode_policy_disabled_summary">此設定檔被裝置管理員停用</string>
     <string name="profile_lockmode_insecure_summary">不要詢問 PIN 碼或密碼</string>
     <string name="profile_lockmode_disabled_summary">停用鎖定畫面</string>
+    <string name="profile_lockmode_disable_warning">停用鎖定畫面後，任何能接觸到這部裝置的人，都可以在無需輸入 PIN 碼、圖形或密碼的情況下將其解鎖，並查看您的資料。</string>
     <string name="profile_airplanemode_title">飛航模式</string>
     <string name="profile_brightness_title">螢幕亮度</string>
     <string name="profile_brightness_override_summary">設為「%1$d%%」</string>

@@ -320,6 +320,7 @@
     <string name="profile_lockmode_policy_disabled_summary">此情景选项已由设备管理员策略禁用</string>
     <string name="profile_lockmode_insecure_summary">不请求 PIN 码或密码</string>
     <string name="profile_lockmode_disabled_summary">禁用锁屏</string>
+    <string name="profile_lockmode_disable_warning">禁用锁屏后，任何能够接触到此设备的人都无需输入 PIN 码、图案或密码，即可解锁并查看您的数据。</string>
     <string name="profile_airplanemode_title">飞行模式</string>
     <string name="profile_brightness_title">屏幕亮度</string>
     <string name="profile_brightness_override_summary">设置到 %1$d%%</string>
