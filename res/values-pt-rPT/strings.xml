@@ -320,6 +320,7 @@
     <string name="profile_lockmode_policy_disabled_summary">Esta opção de perfil está desativada pela política do administrador do dispositivo</string>
     <string name="profile_lockmode_insecure_summary">Não pedir a palavra-passe nem PIN</string>
     <string name="profile_lockmode_disabled_summary">Desativar o ecrã de bloqueio</string>
+    <string name="profile_lockmode_disable_warning">Desativar o ecrã de bloqueio irá permitir que qualquer pessoa com acesso a este dispositivo o desbloqueie e veja os seus dados sem introduzir um PIN, padrão ou palavra-passe.</string>
     <string name="profile_airplanemode_title">Modo de voo</string>
     <string name="profile_brightness_title">Brilho do ecrã</string>
     <string name="profile_brightness_override_summary">Definido para %1$d%%</string>

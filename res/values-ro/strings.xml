@@ -320,6 +320,7 @@
     <string name="profile_lockmode_policy_disabled_summary">Această opțiune a profilului este dezactivată de o politică a administratorului dispozitivului</string>
     <string name="profile_lockmode_insecure_summary">Nu cere codul PIN sau parola</string>
     <string name="profile_lockmode_disabled_summary">Dezactivați ecranul de blocare</string>
+    <string name="profile_lockmode_disable_warning">Dezactivarea ecranului de blocare va permite oricui are acces la acest dispozitiv să îl deblocheze și să vizualizeze datele tale fără a introduce un cod PIN, model sau parolă.</string>
     <string name="profile_airplanemode_title">Mod Avion</string>
     <string name="profile_brightness_title">Luminozitate ecran</string>
     <string name="profile_brightness_override_summary">Setată la %1$d%%</string>
