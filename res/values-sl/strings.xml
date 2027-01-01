@@ -321,6 +321,7 @@
     <string name="profile_lockmode_policy_disabled_summary">To možnost profila je onemogočilo pravilo skrbnika naprave</string>
     <string name="profile_lockmode_insecure_summary">Ne vprašaj za PIN ali geslo</string>
     <string name="profile_lockmode_disabled_summary">Onemogoči zaklepanje zaslona</string>
+    <string name="profile_lockmode_disable_warning">Onemogočenje zaklenjenega zaslona bo dovolilo komurkoli z dostopom do te naprave odklep in ogled vaših podatkov, brez vnašanja PIN, vzorca ali gesla.</string>
     <string name="profile_airplanemode_title">Način za letalo</string>
     <string name="profile_brightness_title">Svetlost zaslona</string>
     <string name="profile_brightness_override_summary">Nastavi na %1$d %%</string>

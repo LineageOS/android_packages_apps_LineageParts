@@ -321,6 +321,7 @@
     <string name="profile_lockmode_policy_disabled_summary">Ta opcja profilu jest wyłączona przez administratora urządzenia</string>
     <string name="profile_lockmode_insecure_summary">Nie pytaj o PIN lub hasło</string>
     <string name="profile_lockmode_disabled_summary">Wyłącz blokadę ekranu</string>
+    <string name="profile_lockmode_disable_warning">Wyłączenie ekranu blokady umożliwi każdej osobie mającej dostęp do tego urządzenia odblokowanie go i przeglądanie twoich danych bez konieczności wprowadzania kodu PIN, wzoru lub hasła.</string>
     <string name="profile_airplanemode_title">Tryb samolotowy</string>
     <string name="profile_brightness_title">Jasność ekranu</string>
     <string name="profile_brightness_override_summary">Ustaw na %1$d%%</string>

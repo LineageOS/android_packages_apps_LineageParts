@@ -322,6 +322,7 @@
     <string name="profile_lockmode_policy_disabled_summary">Ez a profil opció le van tiltva az eszköz adminisztrátori házirendből</string>
     <string name="profile_lockmode_insecure_summary">Ne kérje a PIN-kódját vagy a jelszavát</string>
     <string name="profile_lockmode_disabled_summary">Képernyőzár letiltása</string>
+    <string name="profile_lockmode_disable_warning">A záróképernyő kikapcsolása lehetővé teszi, hogy bárki, aki hozzáfér ehhez a készülékhez, feloldja és PIN-kód, minta vagy jelszó megadása nélkül megnézheti az Ön adatait.</string>
     <string name="profile_airplanemode_title">Repülőgép üzemmód</string>
     <string name="profile_brightness_title">Képernyő fényerő</string>
     <string name="profile_brightness_override_summary">Beállítva a következőre: %1$d%%</string>

@@ -321,6 +321,7 @@
     <string name="profile_lockmode_policy_disabled_summary">Bu profil seçənəyi, bir cihaz inzibatçı siyasəti tərəfindən sıradan çıxarıldı</string>
     <string name="profile_lockmode_insecure_summary">PIN və ya parol soruşma</string>
     <string name="profile_lockmode_disabled_summary">Kilid ekranını sıradan çıxart</string>
+    <string name="profile_lockmode_disable_warning">Kilid ekranını sıradan çıxartmaq, bu cihaza erişimi olan hər kəsə PIN, naxış və ya parol daxil etmədən cihaz kilidini açma və verilərinizi görmə icazəsi verir.</string>
     <string name="profile_airplanemode_title">Təyyarə rejimi</string>
     <string name="profile_brightness_title">Ekran parlaqlığı</string>
     <string name="profile_brightness_override_summary">%1$d%% ayarlandı</string>

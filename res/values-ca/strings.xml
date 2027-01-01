@@ -322,6 +322,7 @@
     <string name="profile_lockmode_policy_disabled_summary">Aquesta opció de perfil està deshabilitada per una política d\'administració de dispositiu</string>
     <string name="profile_lockmode_insecure_summary">No preguntis el PIN o la contrasenya</string>
     <string name="profile_lockmode_disabled_summary">Deshabilita la pantalla de bloqueig</string>
+    <string name="profile_lockmode_disable_warning">Desactivar la pantalla de bloqueig permetrà que qualsevol persona amb accés a aquest dispositiu el desbloquegi i vegi les vostres dades sense haver d\'introduir un PIN, un patró o una contrasenya.</string>
     <string name="profile_airplanemode_title">Mode avió</string>
     <string name="profile_brightness_title">Lluminositat de la pantalla</string>
     <string name="profile_brightness_override_summary">Estableix a %1$d%%</string>

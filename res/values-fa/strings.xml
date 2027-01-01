@@ -321,6 +321,7 @@
     <string name="profile_lockmode_policy_disabled_summary">این گزینه نمایه توسط سیاست یکی از مدیر های دستگاه از کار افتاده است</string>
     <string name="profile_lockmode_insecure_summary">درخواست پین یا گذرواژه نکن</string>
     <string name="profile_lockmode_disabled_summary">از کار انداختن صفحهٔ قفل</string>
+    <string name="profile_lockmode_disable_warning">غیرفعال کردن صفحه‌قفل به هر کسی که به این دستگاه دسترسی دارد اجازه می‌دهد قفل آن را باز و داده‌های شما را بدون وارد کردن پین، الگو یا رمز عبور مشاهده کند.</string>
     <string name="profile_airplanemode_title">حالت هواپیما</string>
     <string name="profile_brightness_title">روشنایی صفحه</string>
     <string name="profile_brightness_override_summary">تنظیم به %1$Id%%</string>

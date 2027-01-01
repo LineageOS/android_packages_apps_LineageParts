@@ -321,6 +321,7 @@
     <string name="profile_lockmode_policy_disabled_summary">אפשרות זאת מושבתת עקב מדיניות מנהל המכשיר</string>
     <string name="profile_lockmode_insecure_summary">אל תבקש PIN או סיסמה</string>
     <string name="profile_lockmode_disabled_summary">השבתת מסך נעילה</string>
+    <string name="profile_lockmode_disable_warning">השבתת מסך הנעילה תאפשר לכל מי שיש לו גישה למכשיר הזה לבטל את הנעילה שלו ולצפות בנתונים שלך בלי להזין קוד סודי, קו ביטול נעילה או סיסמה.</string>
     <string name="profile_airplanemode_title">מצב טיסה</string>
     <string name="profile_brightness_title">בהירות מסך</string>
     <string name="profile_brightness_override_summary">הגדר ל־%1$d%%</string>
