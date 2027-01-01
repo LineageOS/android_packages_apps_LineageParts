@@ -349,6 +349,7 @@
     <string name="profile_lockmode_policy_disabled_summary">Tá an rogha próifíle seo díchumasaithe ag polasaí riarthóra gléis</string>
     <string name="profile_lockmode_insecure_summary">Ná iarr PIN nó pasfhocal</string>
     <string name="profile_lockmode_disabled_summary">Díchumasaigh an scáileán glas</string>
+    <string name="profile_lockmode_disable_warning">Má dhíchumasaíonn tú an scáileán glasála, beidh aon duine a bhfuil rochtain aige ar an bhfeiste seo in ann í a dhíghlasáil agus do shonraí a fheiceáil gan PIN, patrún nó pasfhocal a chur isteach.</string>
     <string name="profile_airplanemode_title">Modh eitleáin</string>
     <string name="profile_brightness_title">Gile an scáileáin</string>
     <string name="profile_brightness_override_summary">Socraigh go %1$d%%</string>

@@ -68,8 +68,15 @@
     <string name="accessories_accessory_status_disconnected">قطع شده</string>
     <string name="accessories_accessory_status_disabled">غیرفعال</string>
     <string name="accessories_accessory_status_enabled">فعال</string>
+    <string name="accessories_battery_status_unknown">ناشناخته</string>
     <string name="accessories_battery_status_charging">ﺩﺭ ﺣﺎﻝ ﺷﺎﺭﮊ</string>
+    <string name="accessories_battery_status_discharging">تخلیه شارژ</string>
+    <string name="accessories_battery_status_not_charging">شارژ نمی‌شود</string>
+    <string name="accessories_bluetooth_required_title">نیاز به بلوتوث</string>
+    <string name="accessories_bluetooth_required_message">%s از طریق بلوتوث متصل می‌شود. برای استفاده از آن، بلوتوث را روشن کنید.</string>
     <string name="accessories_bluetooth_required_turn_on">روشن کردن</string>
+    <string name="accessories_bluetooth_off_title">بلوتوث خاموش است</string>
+    <string name="accessories_bluetooth_off_message">هیچ اقدامی انجام نشده است. تا زمانی که بلوتوث روشن نشود، %s متصل نخواهد شد.</string>
     <string name="charging_control_title">کنترل شارژ</string>
     <string name="charging_control_enable_title">فعال کردن کنترل شارژ</string>
     <string name="charging_control_mode_title">حالت شارژ</string>
@@ -343,6 +350,7 @@
     <string name="profile_lockmode_policy_disabled_summary">این گزینه نمایه توسط سیاست یکی از مدیر های دستگاه از کار افتاده است</string>
     <string name="profile_lockmode_insecure_summary">درخواست پین یا گذرواژه نکن</string>
     <string name="profile_lockmode_disabled_summary">از کار انداختن صفحهٔ قفل</string>
+    <string name="profile_lockmode_disable_warning">غیرفعال کردن صفحه‌قفل به هر کسی که به این دستگاه دسترسی دارد اجازه می‌دهد قفل آن را باز و داده‌های شما را بدون وارد کردن پین، الگو یا رمز عبور مشاهده کند.</string>
     <string name="profile_airplanemode_title">حالت هواپیما</string>
     <string name="profile_brightness_title">روشنایی صفحه</string>
     <string name="profile_brightness_override_summary">تنظیم به %1$Id%%</string>

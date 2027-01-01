@@ -342,6 +342,7 @@
     <string name="profile_lockmode_policy_disabled_summary">このプロファイルオプションは端末管理者の方針によって無効にされています</string>
     <string name="profile_lockmode_insecure_summary">PINまたはパスワードを要求しない</string>
     <string name="profile_lockmode_disabled_summary">ロック画面を無効にする</string>
+    <string name="profile_lockmode_disable_warning">ロック画面を無効にすると、このデバイスにアクセスできる人は誰でも PIN、パターン、またはパスワードを入力することなくロックを解除し、あなたのデータを閲覧できるようになります。</string>
     <string name="profile_airplanemode_title">機内モード</string>
     <string name="profile_brightness_title">画面の明るさ</string>
     <string name="profile_brightness_override_summary">%1$d%%に設定</string>

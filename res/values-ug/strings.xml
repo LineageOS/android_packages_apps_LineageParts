@@ -349,6 +349,7 @@
     <string name="profile_lockmode_policy_disabled_summary">بۇ تەرجىمىھال تاللانمىسىنى ئۈسكۈنە باشقۇرۇش تۈزۈمى چەكلىگەن</string>
     <string name="profile_lockmode_insecure_summary">PIN ياكى ئىم سورىما</string>
     <string name="profile_lockmode_disabled_summary">ئېكران قۇلۇپلاشنى چەكلەيدۇ</string>
+    <string name="profile_lockmode_disable_warning">ئېكران قۇلۇپ چەكلەنگەندىن كېيىن، بۇ ئۈسكۈنە بىلەن ئۇچرىشالايدىغان خالىغان كىشى PIN، ئەندىزە ياكى ئىم كىرگۈزمەستىن ئۈسكۈنە قۇلۇپىنى ئېچىپ ۋە سانلىق مەلۇماتلىرىڭىزنى كۆرەلەيدۇ.</string>
     <string name="profile_airplanemode_title">ئايروپىلان ھالىتى</string>
     <string name="profile_brightness_title">ئېكران يورۇقلۇقى</string>
     <string name="profile_brightness_override_summary">%1$d%% غا تەڭشە</string>
